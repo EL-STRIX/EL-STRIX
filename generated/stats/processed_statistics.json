@@ -1,25 +1,25 @@
 {
   "profile": {
-    "total_public_repositories": 10,
-    "total_followers": 14,
+    "total_public_repositories": 11,
+    "total_followers": 15,
     "total_following": 14,
     "profile_creation_date": "2025-03-21T15:07:47Z",
-    "days_since_account_creation": 616,
+    "days_since_account_creation": 617,
     "account_age_years": 1.69
   },
   "repositories": {
-    "repository_count": 13,
-    "public_repository_count": 10,
+    "repository_count": 14,
+    "public_repository_count": 11,
     "private_repository_count": 3,
     "archived_repository_count": 0,
     "forked_repository_count": 0,
-    "original_repository_count": 13,
-    "active_repository_count": 11,
-    "repository_growth": 13
+    "original_repository_count": 14,
+    "active_repository_count": 12,
+    "repository_growth": 14
   },
   "stars": {
     "total_stars": 23,
-    "average_stars": 1.77,
+    "average_stars": 1.64,
     "most_starred_repository": "C-GAMES-COLLECTION",
     "least_starred_repository": "Wedding-Invitation",
     "star_ranking": [
@@ -56,6 +56,10 @@
         "stars": 0
       },
       {
+        "repository": "ML-Project",
+        "stars": 0
+      },
+      {
         "repository": "Resume-Job-Matching",
         "stars": 0
       },
@@ -77,7 +81,7 @@
       }
     ],
     "star_distribution": {
-      "0": 7,
+      "0": 8,
       "1-10": 6,
       "11-50": 0,
       "51-100": 0,
@@ -86,7 +90,7 @@
   },
   "forks": {
     "total_forks": 5,
-    "average_forks": 0.38,
+    "average_forks": 0.36,
     "most_forked_repository": "Docyra",
     "repository_fork_rankings": [
       {
@@ -118,6 +122,10 @@
         "forks": 0
       },
       {
+        "repository": "ML-Project",
+        "forks": 0
+      },
+      {
         "repository": "Portfolio-V1.0",
         "forks": 0
       },
@@ -144,11 +152,11 @@
     ]
   },
   "commits": {
-    "total_commits": 2020,
-    "public_commits": 1765,
-    "total_git_commits": 2750,
-    "recent_commits": 323,
-    "commit_frequency": 10.77,
+    "total_commits": 2024,
+    "public_commits": 1769,
+    "total_git_commits": 2754,
+    "recent_commits": 327,
+    "commit_frequency": 10.9,
     "commits_per_repository": {
       "LUMINA": 25,
       "Portfolio-V2.0": 8,
@@ -157,7 +165,7 @@
       "Finzo": 1558,
       "Slotara": 69,
       "Portfolio-V1.0": 20,
-      "EL-STRIX": 468,
+      "EL-STRIX": 469,
       "CampusPlus": 68,
       "SHIPYAED": 30,
       "ShadowFox_Personal_Portfolio": 2,
@@ -167,13 +175,10 @@
       "IMDB-Clone": 67,
       "Automated-Resume-Parser": 14,
       "Resume-Job-Matching": 18,
-      "Wedding-Invitation": 3
+      "Wedding-Invitation": 3,
+      "ML-Project": 3
     },
     "commit_timeline": [
-      {
-        "date": "2026-10-29",
-        "commits": 1
-      },
       {
         "date": "2026-10-30",
         "commits": 3
@@ -292,71 +297,81 @@
       },
       {
         "date": "2026-11-28",
-        "commits": 4
+        "commits": 9
+      },
+      {
+        "date": "2026-11-29",
+        "commits": 0
       }
     ]
   },
   "contributions": {
-    "total_contributions": 2164,
+    "total_contributions": 2169,
     "max_daily_contributions": 104,
     "current_streak": 108,
     "longest_streak": 108,
-    "yearly_contributions": 2164
+    "yearly_contributions": 2169
   },
   "loc": {
-    "total_lines": 1755928,
-    "additions": 1755928,
-    "deletions": 1350157,
-    "net_lines": 405771
+    "total_lines": 1756408,
+    "additions": 1756408,
+    "deletions": 1350483,
+    "net_lines": 405925
   },
   "languages": {
-    "languages_used": 6,
-    "total_bytes": 60322816,
+    "languages_used": 7,
+    "total_bytes": 60933120,
     "most_used_language": "PHP",
     "percentage_per_language": {
-      "PHP": 36.88,
-      "JavaScript": 32.99,
-      "Python": 11.73,
-      "HTML": 9.14,
-      "TypeScript": 5.46,
-      "C": 3.8
+      "PHP": 36.51,
+      "JavaScript": 32.66,
+      "Python": 11.62,
+      "HTML": 9.05,
+      "TypeScript": 5.4,
+      "C": 3.76,
+      "Jupyter Notebook": 0.99
     },
     "language_ranking": [
       {
         "language": "PHP",
         "bytes": 22248448,
-        "percentage": 36.88
+        "percentage": 36.51
       },
       {
         "language": "JavaScript",
         "bytes": 19901440,
-        "percentage": 32.99
+        "percentage": 32.66
       },
       {
         "language": "Python",
-        "bytes": 7074816,
-        "percentage": 11.73
+        "bytes": 7078912,
+        "percentage": 11.62
       },
       {
         "language": "HTML",
         "bytes": 5513216,
-        "percentage": 9.14
+        "percentage": 9.05
       },
       {
         "language": "TypeScript",
         "bytes": 3291136,
-        "percentage": 5.46
+        "percentage": 5.4
       },
       {
         "language": "C",
         "bytes": 2293760,
-        "percentage": 3.8
+        "percentage": 3.76
+      },
+      {
+        "language": "Jupyter Notebook",
+        "bytes": 606208,
+        "percentage": 0.99
       }
     ]
   },
   "activity": {
-    "most_recently_updated_repository": "Wedding-Invitation",
-    "recently_created_repository": "Wedding-Invitation",
+    "most_recently_updated_repository": "ML-Project",
+    "recently_created_repository": "ML-Project",
     "oldest_repository": "Finzo",
     "most_active_repository": null,
     "least_active_repository": null
@@ -431,7 +446,7 @@
     "repository_growth": [
       {
         "year": "2026",
-        "count": 13
+        "count": 14
       }
     ],
     "star_growth": [],
@@ -839,20 +854,24 @@
       },
       {
         "date": "2026-11-22",
-        "commits": 137
+        "commits": 142
+      },
+      {
+        "date": "2026-11-29",
+        "commits": 0
       }
     ]
   },
   "recent_activity": {
     "latest_commit": null,
-    "latest_repository": "Wedding-Invitation",
+    "latest_repository": "ML-Project",
     "latest_release": "v5.0.1",
-    "latest_update": "Wedding-Invitation"
+    "latest_update": "ML-Project"
   },
   "summary": {
-    "repository_summary": "Creator of 13 repositories.",
+    "repository_summary": "Creator of 14 repositories.",
     "language_summary": "Primary language is PHP.",
-    "activity_summary": "Most recently working on Wedding-Invitation.",
+    "activity_summary": "Most recently working on ML-Project.",
     "community_summary": "Received 23 stars across all projects."
   }
 }
