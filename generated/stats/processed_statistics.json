@@ -4,7 +4,7 @@
     "total_followers": 15,
     "total_following": 14,
     "profile_creation_date": "2025-03-21T15:07:47Z",
-    "days_since_account_creation": 617,
+    "days_since_account_creation": 618,
     "account_age_years": 1.69
   },
   "repositories": {
@@ -152,11 +152,11 @@
     ]
   },
   "commits": {
-    "total_commits": 2024,
-    "public_commits": 1769,
-    "total_git_commits": 2754,
-    "recent_commits": 327,
-    "commit_frequency": 10.9,
+    "total_commits": 2025,
+    "public_commits": 1770,
+    "total_git_commits": 2755,
+    "recent_commits": 325,
+    "commit_frequency": 10.83,
     "commits_per_repository": {
       "LUMINA": 25,
       "Portfolio-V2.0": 8,
@@ -165,7 +165,7 @@
       "Finzo": 1558,
       "Slotara": 69,
       "Portfolio-V1.0": 20,
-      "EL-STRIX": 469,
+      "EL-STRIX": 470,
       "CampusPlus": 68,
       "SHIPYAED": 30,
       "ShadowFox_Personal_Portfolio": 2,
@@ -179,10 +179,6 @@
       "ML-Project": 3
     },
     "commit_timeline": [
-      {
-        "date": "2026-10-30",
-        "commits": 3
-      },
       {
         "date": "2026-10-31",
         "commits": 9
@@ -301,76 +297,80 @@
       },
       {
         "date": "2026-11-29",
+        "commits": 1
+      },
+      {
+        "date": "2026-11-30",
         "commits": 0
       }
     ]
   },
   "contributions": {
-    "total_contributions": 2169,
+    "total_contributions": 2170,
     "max_daily_contributions": 104,
-    "current_streak": 108,
-    "longest_streak": 108,
-    "yearly_contributions": 2169
+    "current_streak": 109,
+    "longest_streak": 109,
+    "yearly_contributions": 2170
   },
   "loc": {
-    "total_lines": 1756408,
-    "additions": 1756408,
-    "deletions": 1350483,
-    "net_lines": 405925
+    "total_lines": 1757020,
+    "additions": 1757020,
+    "deletions": 1350777,
+    "net_lines": 406243
   },
   "languages": {
     "languages_used": 7,
-    "total_bytes": 60933120,
+    "total_bytes": 57099264,
     "most_used_language": "PHP",
     "percentage_per_language": {
-      "PHP": 36.51,
-      "JavaScript": 32.66,
-      "Python": 11.62,
-      "HTML": 9.05,
-      "TypeScript": 5.4,
-      "C": 3.76,
-      "Jupyter Notebook": 0.99
+      "PHP": 38.96,
+      "JavaScript": 34.85,
+      "HTML": 9.66,
+      "TypeScript": 5.76,
+      "Python": 5.68,
+      "C": 4.02,
+      "Jupyter Notebook": 1.06
     },
     "language_ranking": [
       {
         "language": "PHP",
         "bytes": 22248448,
-        "percentage": 36.51
+        "percentage": 38.96
       },
       {
         "language": "JavaScript",
         "bytes": 19901440,
-        "percentage": 32.66
-      },
-      {
-        "language": "Python",
-        "bytes": 7078912,
-        "percentage": 11.62
+        "percentage": 34.85
       },
       {
         "language": "HTML",
         "bytes": 5513216,
-        "percentage": 9.05
+        "percentage": 9.66
       },
       {
         "language": "TypeScript",
         "bytes": 3291136,
-        "percentage": 5.4
+        "percentage": 5.76
+      },
+      {
+        "language": "Python",
+        "bytes": 3245056,
+        "percentage": 5.68
       },
       {
         "language": "C",
         "bytes": 2293760,
-        "percentage": 3.76
+        "percentage": 4.02
       },
       {
         "language": "Jupyter Notebook",
         "bytes": 606208,
-        "percentage": 0.99
+        "percentage": 1.06
       }
     ]
   },
   "activity": {
-    "most_recently_updated_repository": "ML-Project",
+    "most_recently_updated_repository": "EL-STRIX",
     "recently_created_repository": "ML-Project",
     "oldest_repository": "Finzo",
     "most_active_repository": null,
@@ -858,7 +858,7 @@
       },
       {
         "date": "2026-11-29",
-        "commits": 0
+        "commits": 1
       }
     ]
   },
@@ -866,12 +866,12 @@
     "latest_commit": null,
     "latest_repository": "ML-Project",
     "latest_release": "v5.0.1",
-    "latest_update": "ML-Project"
+    "latest_update": "EL-STRIX"
   },
   "summary": {
     "repository_summary": "Creator of 14 repositories.",
     "language_summary": "Primary language is PHP.",
-    "activity_summary": "Most recently working on ML-Project.",
+    "activity_summary": "Most recently working on EL-STRIX.",
     "community_summary": "Received 23 stars across all projects."
   }
 }
