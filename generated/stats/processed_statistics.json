@@ -4,7 +4,7 @@
     "total_followers": 15,
     "total_following": 14,
     "profile_creation_date": "2025-03-21T15:07:47Z",
-    "days_since_account_creation": 618,
+    "days_since_account_creation": 619,
     "account_age_years": 1.69
   },
   "repositories": {
@@ -152,11 +152,11 @@
     ]
   },
   "commits": {
-    "total_commits": 2025,
-    "public_commits": 1770,
-    "total_git_commits": 2755,
-    "recent_commits": 325,
-    "commit_frequency": 10.83,
+    "total_commits": 2026,
+    "public_commits": 1771,
+    "total_git_commits": 2756,
+    "recent_commits": 317,
+    "commit_frequency": 10.57,
     "commits_per_repository": {
       "LUMINA": 25,
       "Portfolio-V2.0": 8,
@@ -165,7 +165,7 @@
       "Finzo": 1558,
       "Slotara": 69,
       "Portfolio-V1.0": 20,
-      "EL-STRIX": 470,
+      "EL-STRIX": 471,
       "CampusPlus": 68,
       "SHIPYAED": 30,
       "ShadowFox_Personal_Portfolio": 2,
@@ -179,10 +179,6 @@
       "ML-Project": 3
     },
     "commit_timeline": [
-      {
-        "date": "2026-10-31",
-        "commits": 9
-      },
       {
         "date": "2026-11-01",
         "commits": 3
@@ -301,33 +297,37 @@
       },
       {
         "date": "2026-11-30",
+        "commits": 1
+      },
+      {
+        "date": "2026-12-01",
         "commits": 0
       }
     ]
   },
   "contributions": {
-    "total_contributions": 2170,
+    "total_contributions": 2171,
     "max_daily_contributions": 104,
-    "current_streak": 109,
-    "longest_streak": 109,
-    "yearly_contributions": 2170
+    "current_streak": 110,
+    "longest_streak": 110,
+    "yearly_contributions": 2171
   },
   "loc": {
-    "total_lines": 1757020,
-    "additions": 1757020,
-    "deletions": 1350777,
-    "net_lines": 406243
+    "total_lines": 1757359,
+    "additions": 1757359,
+    "deletions": 1351083,
+    "net_lines": 406276
   },
   "languages": {
     "languages_used": 7,
-    "total_bytes": 57099264,
+    "total_bytes": 57103360,
     "most_used_language": "PHP",
     "percentage_per_language": {
       "PHP": 38.96,
       "JavaScript": 34.85,
-      "HTML": 9.66,
+      "HTML": 9.65,
       "TypeScript": 5.76,
-      "Python": 5.68,
+      "Python": 5.69,
       "C": 4.02,
       "Jupyter Notebook": 1.06
     },
@@ -345,7 +345,7 @@
       {
         "language": "HTML",
         "bytes": 5513216,
-        "percentage": 9.66
+        "percentage": 9.65
       },
       {
         "language": "TypeScript",
@@ -354,8 +354,8 @@
       },
       {
         "language": "Python",
-        "bytes": 3245056,
-        "percentage": 5.68
+        "bytes": 3249152,
+        "percentage": 5.69
       },
       {
         "language": "C",
@@ -858,7 +858,7 @@
       },
       {
         "date": "2026-11-29",
-        "commits": 1
+        "commits": 2
       }
     ]
   },
