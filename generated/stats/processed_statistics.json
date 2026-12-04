@@ -152,9 +152,9 @@
     ]
   },
   "commits": {
-    "total_commits": 2028,
-    "public_commits": 1773,
-    "total_git_commits": 2758,
+    "total_commits": 2029,
+    "public_commits": 1774,
+    "total_git_commits": 2759,
     "recent_commits": 309,
     "commit_frequency": 10.3,
     "commits_per_repository": {
@@ -165,7 +165,7 @@
       "Finzo": 1558,
       "Slotara": 69,
       "Portfolio-V1.0": 20,
-      "EL-STRIX": 473,
+      "EL-STRIX": 474,
       "CampusPlus": 68,
       "SHIPYAED": 30,
       "ShadowFox_Personal_Portfolio": 2,
@@ -179,10 +179,6 @@
       "ML-Project": 3
     },
     "commit_timeline": [
-      {
-        "date": "2026-11-03",
-        "commits": 1
-      },
       {
         "date": "2026-11-04",
         "commits": 1
@@ -301,71 +297,75 @@
       },
       {
         "date": "2026-12-03",
+        "commits": 1
+      },
+      {
+        "date": "2026-12-04",
         "commits": 0
       }
     ]
   },
   "contributions": {
-    "total_contributions": 2173,
+    "total_contributions": 2174,
     "max_daily_contributions": 104,
-    "current_streak": 0,
-    "longest_streak": 112,
-    "yearly_contributions": 2173
+    "current_streak": 113,
+    "longest_streak": 113,
+    "yearly_contributions": 2174
   },
   "loc": {
-    "total_lines": 1757912,
-    "additions": 1757912,
-    "deletions": 1351636,
-    "net_lines": 406276
+    "total_lines": 1758187,
+    "additions": 1758187,
+    "deletions": 1352050,
+    "net_lines": 406137
   },
   "languages": {
     "languages_used": 7,
-    "total_bytes": 57451520,
+    "total_bytes": 57805824,
     "most_used_language": "PHP",
     "percentage_per_language": {
-      "PHP": 38.73,
-      "JavaScript": 34.64,
-      "HTML": 9.6,
-      "Python": 6.26,
-      "TypeScript": 5.73,
-      "C": 3.99,
-      "Jupyter Notebook": 1.06
+      "PHP": 38.49,
+      "JavaScript": 34.43,
+      "HTML": 9.54,
+      "Python": 6.84,
+      "TypeScript": 5.69,
+      "C": 3.97,
+      "Jupyter Notebook": 1.05
     },
     "language_ranking": [
       {
         "language": "PHP",
         "bytes": 22248448,
-        "percentage": 38.73
+        "percentage": 38.49
       },
       {
         "language": "JavaScript",
         "bytes": 19901440,
-        "percentage": 34.64
+        "percentage": 34.43
       },
       {
         "language": "HTML",
         "bytes": 5513216,
-        "percentage": 9.6
+        "percentage": 9.54
       },
       {
         "language": "Python",
-        "bytes": 3597312,
-        "percentage": 6.26
+        "bytes": 3951616,
+        "percentage": 6.84
       },
       {
         "language": "TypeScript",
         "bytes": 3291136,
-        "percentage": 5.73
+        "percentage": 5.69
       },
       {
         "language": "C",
         "bytes": 2293760,
-        "percentage": 3.99
+        "percentage": 3.97
       },
       {
         "language": "Jupyter Notebook",
         "bytes": 606208,
-        "percentage": 1.06
+        "percentage": 1.05
       }
     ]
   },
@@ -858,7 +858,7 @@
       },
       {
         "date": "2026-11-29",
-        "commits": 4
+        "commits": 5
       }
     ]
   },
