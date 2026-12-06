@@ -6,11 +6,7 @@
 
 <div align="center">
 
-**Contact:** {% if portfolio_url %}[Portfolio ({{ portfolio }})]({{ portfolio_url }}) · {% endif %}{% if linkedin_url %}[LinkedIn]({{ linkedin_url }}) · {% endif %}[GitHub](https://github.com/{{ username }}){% if email %} · [{{ email }}](mailto:{{ email }}){% endif %}
-
-{% set linked_projects = profile_projects | selectattr("url") | list %}
-
-**Featured Repositories:** {% for proj in linked_projects %}[{{ proj.name }}]({{ proj.url }}){% if not loop.last %} · {% endif %}{% endfor %}
+**Contact:** {% if portfolio_url %}[Portfolio]({{ portfolio_url }}) · {% endif %}{% if linkedin_url %}[LinkedIn]({{ linkedin_url }}) · {% endif %}[GitHub](https://github.com/{{ username }}){% if email %} · [{{ email }}](mailto:{{ email }}){% endif %}
 
 
 </div>

@@ -1,14 +1,12 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796592029" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796592029" />
-  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796592029" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796592490" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796592490" />
+  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796592490" width="100%" />
 </picture>
 
 <div align="center">
 
-**Contact:** [Portfolio (Released)](https://portfolio-v1-0-zeta-seven.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sujay-paul-684537374/) · [GitHub](https://github.com/EL-STRIX) · [sujaypaul892@gmail.com](mailto:sujaypaul892@gmail.com)
-
-**Featured Repositories:** [Finzo](https://github.com/EL-STRIX/Finzo) · [C Games Collection](https://github.com/EL-STRIX/C-GAMES-COLLECTION) · [CampusPlus](https://github.com/EL-STRIX/CampusPlus) · [Docyra](https://github.com/EL-STRIX/Docyra) · [IMDb Clone](https://github.com/EL-STRIX/IMDB-Clone) · [Vibe Check](https://github.com/EL-STRIX/Vibe-Check)
+**Contact:** [Portfolio](https://portfolio-v1-0-zeta-seven.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sujay-paul-684537374/) · [GitHub](https://github.com/EL-STRIX) · [sujaypaul892@gmail.com](mailto:sujaypaul892@gmail.com)
 
 </div>
 
