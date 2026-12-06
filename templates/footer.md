@@ -1,5 +1,5 @@
 <div align="center">
 
-Last updated: {{ last_updated }}
+<sub>Last updated: {{ last_updated }}</sub>
 
 </div>

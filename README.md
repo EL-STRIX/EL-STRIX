@@ -1,11 +1,62 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796533213" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796533213" />
-  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796533213" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796588670" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796588670" />
+  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796588670" width="100%" />
 </picture>
 
 <div align="center">
 
-Last updated: 2026-12-06 10:30:13 IST
+**Contact:** [Portfolio (Released)](https://portfolio-v1-0-zeta-seven.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sujay-paul-684537374/) · [GitHub](https://github.com/EL-STRIX) · [sujaypaul892@gmail.com](mailto:sujaypaul892@gmail.com)
+
+**Featured Repositories:** [Finzo](https://github.com/EL-STRIX/Finzo) · [C Games Collection](https://github.com/EL-STRIX/C-GAMES-COLLECTION) · [CampusPlus](https://github.com/EL-STRIX/CampusPlus) · [Docyra](https://github.com/EL-STRIX/Docyra)
+
+</div>
+
+<details>
+<summary>Mobile &amp; Plain-Text Profile View</summary>
+
+### Sujay Paul (`EL-STRIX`)
+
+Software Developer | Full-Stack | Open to Internships
+
+#### Technical Skills
+- **Primary Languages:** PHP, JavaScript, Python, C
+- **Additional Langs:** TypeScript
+- **Frontend:** HTML, CSS, React, Angular, Tailwind CSS
+- **Backend:** PHP, Node.js, Express.js, REST APIs
+- **Database:** MySQL, PostgreSQL, MongoDB
+- **Tools:** Git, GitHub, VS Code, JetBrains IDEs, Vercel
+- **DevOps &amp; CI/CD:** GitHub Actions, CI/CD
+- **OS:** Windows, Ubuntu
+- **Spoken:** English, Bengali, Hindi
+- **Status:** Open to Software Internships &amp; Freelance
+
+#### Contact
+- **Location:** Kolkata, West Bengal, India
+- **GitHub:** [EL-STRIX](https://github.com/EL-STRIX)
+- **LinkedIn:** [Sujay Paul](https://www.linkedin.com/in/sujay-paul-684537374/)
+- **Portfolio:** [Released](https://portfolio-v1-0-zeta-seven.vercel.app/)
+- **Email:** [sujaypaul892@gmail.com](mailto:sujaypaul892@gmail.com)
+
+#### Featured Projects
+- [**Finzo**](https://github.com/EL-STRIX/Finzo) (`Released`) — Core banking platform with role-based portals, KYC workflows, and double-entry ledger. *Stack: PHP, MySQL, JavaScript, Tailwind CSS*
+- [**C Games Collection**](https://github.com/EL-STRIX/C-GAMES-COLLECTION) (`Released`) — Desktop mini-game suite with a unified GTK4 launcher and GLib score persistence. *Stack: C, GTK4, GLib, CSS*
+- [**CampusPlus**](https://github.com/EL-STRIX/CampusPlus) (`Released`) — Campus lab hardware fault reporting platform with duplicate detection and admin triage. *Stack: React, Node.js, Express.js, PostgreSQL, Prisma, Tailwind CSS*
+- [**Docyra**](https://github.com/EL-STRIX/Docyra) (`Released`) — Multi-tenant clinic appointment platform with React patient portal and Angular ops. *Stack: React, Angular, Node.js, Express.js, MongoDB, Socket.IO*
+- **Smart Parking System** (`In Development`) — Smart parking solution with an admin web interface and a user-facing application.
+
+#### GitHub Statistics
+- **Repositories:** 8 (Public: 6, Private: 2)
+- **Stars Earned:** 23
+- **Commits:** 1,849 (Contributions: 1,989)
+- **Pull Requests:** 127 (Merged: 109)
+- **Current Streak:** 97 days (Longest: 97 days)
+- **Followers:** 14
+
+</details>
+
+<div align="center">
+
+<sub>Last updated: 07 Dec 2026, 01:54 AM IST</sub>
 
 </div>

@@ -1,7 +1,10 @@
 """README Template Generation Engine."""
 
-from datetime import datetime
+import os
+import re
+from datetime import datetime, timedelta, timezone
 from typing import Any
+from zoneinfo import ZoneInfo
 
 import jinja2
 from config_loader import ConfigLoader
@@ -14,7 +17,7 @@ from utils.json_helpers import load_json
 class ReadmeEngine:
     """Core engine for generating the README.md from templates and data."""
 
-    def __init__(self):
+    def __init__(self) -> None:
         """Initialize the ReadmeEngine."""
         self.env = jinja2.Environment(
             loader=jinja2.FileSystemLoader(str(PathManager.TEMPLATES_DIR)),
@@ -24,69 +27,100 @@ class ReadmeEngine:
         )
         self.readme_path = PathManager.ROOT_DIR / "README.md"
 
-    def _prepare_data(self) -> dict[str, Any]:
+    def _extract_existing_last_updated(self) -> str | None:
+        """Read the previous 'Last updated:' timestamp from README.md if present."""
+        if not self.readme_path.exists():
+            return None
+        try:
+            content = self.readme_path.read_text(encoding="utf-8")
+            match = re.search(r"Last updated:\s*([^<\r\n]+)", content)
+            if match:
+                return match.group(1).strip()
+        except OSError:
+            return None
+        return None
+
+    def _format_timestamp(self, profile_cfg: dict[str, Any]) -> tuple[str, int]:
+        """Format current timestamp in configured timezone (default Asia/Kolkata / IST)."""
+        tz_name = profile_cfg.get("timezone") or os.environ.get("TZ") or "Asia/Kolkata"
+        try:
+            user_tz = ZoneInfo(tz_name)
+        except Exception:
+            user_tz = timezone(timedelta(hours=5, minutes=30))
+
+        local_time = datetime.now(user_tz)
+        if tz_name == "Asia/Kolkata" or local_time.utcoffset() == timedelta(hours=5, minutes=30):
+            tz_abbr = "IST"
+        else:
+            tz_abbr = local_time.strftime("%Z") or tz_name
+
+        formatted = local_time.strftime(f"%d %b %Y, %I:%M %p {tz_abbr}")
+        return formatted, int(local_time.timestamp())
+
+    def _prepare_data(self, update_timestamp: bool = True) -> dict[str, Any]:
         """Gather all necessary data for the templates."""
         logger.debug("Loading configuration and statistical data for README generation.")
 
         try:
-            # Load configs
             configs = ConfigLoader.load_all()
             profile_cfg = configs.get("profile", {})
 
-            # Load stats
             stats_path = PathManager.GENERATED_STATS_DIR / "processed_statistics.json"
-            stats = load_json(stats_path)
+            stats = load_json(stats_path) if stats_path.exists() else {}
             if not isinstance(stats, dict):
                 stats = {}
 
             profile_stats = stats.get("profile", {})
+            repo_stats = stats.get("repositories", {})
             star_stats = stats.get("stars", {})
             fork_stats = stats.get("forks", {})
             lang_stats = stats.get("languages", {})
+            contrib_stats = stats.get("contributions", {})
+            pr_stats = stats.get("pull_requests", {})
 
-            # Load featured projects from stats payload (Pre-computed in Phase 03)
             featured_repos = stats.get("featured_projects", [])
 
-            # Timestamp in user timezone (configured in profile.json or TZ environment variable)
-            import os
-            from datetime import timedelta, timezone
-            from zoneinfo import ZoneInfo
+            formatted_time, cache_bust = self._format_timestamp(profile_cfg)
+            if update_timestamp:
+                last_updated = formatted_time
+            else:
+                last_updated = self._extract_existing_last_updated() or formatted_time
 
-            tz_name = profile_cfg.get("timezone") or os.environ.get("TZ") or "Asia/Kolkata"
-            try:
-                user_tz = ZoneInfo(tz_name)
-            except Exception:
-                user_tz = timezone(timedelta(hours=5, minutes=30))
-
-            local_time = datetime.now(user_tz)
-            tz_abbr = local_time.strftime("%Z") or tz_name
-            last_updated = local_time.strftime(f"%Y-%m-%d %H:%M:%S {tz_abbr}")
-            cache_bust = int(local_time.timestamp())
-
-            # Prepare context dictionary
             context = {
                 # Profile & Header
                 "name": profile_cfg.get("name", "Unknown"),
                 "username": profile_cfg.get("username", "Unknown"),
+                "role": profile_cfg.get("role", ""),
                 "bio": profile_cfg.get("bio", ""),
                 "company": profile_cfg.get("company", ""),
                 "location": profile_cfg.get("location", ""),
                 "website": profile_cfg.get("website", ""),
                 "email": profile_cfg.get("email", ""),
+                "linkedin": profile_cfg.get("linkedin", ""),
+                "linkedin_url": profile_cfg.get("linkedin_url", ""),
+                "portfolio": profile_cfg.get("portfolio", ""),
+                "portfolio_url": profile_cfg.get("portfolio_url", ""),
+                "tech_stack": profile_cfg.get("tech_stack", []),
+                "profile_projects": profile_cfg.get("featured_projects", []),
                 # Stats
+                "total_repos": repo_stats.get("repository_count", 0),
+                "private_repos": repo_stats.get("private_repository_count", 0),
                 "total_stars": star_stats.get("total_stars", 0),
                 "total_forks": fork_stats.get("total_forks", 0),
                 "public_repos": profile_stats.get("total_public_repositories", 0),
                 "followers": profile_stats.get("total_followers", 0),
                 "following": profile_stats.get("total_following", 0),
                 "total_commits": stats.get("commits", {}).get("total_commits", 0),
-                "total_contributions": stats.get("contributions", {}).get("total_contributions", 0),
+                "total_contributions": contrib_stats.get("total_contributions", 0),
+                "current_streak": contrib_stats.get("current_streak", 0),
+                "longest_streak": contrib_stats.get("longest_streak", 0),
                 "total_issues": stats.get("issues", {}).get("total_issues", 0),
-                "total_prs": stats.get("pull_requests", {}).get("total_pull_requests", 0),
+                "total_prs": pr_stats.get("total_pull_requests", 0),
+                "merged_prs": pr_stats.get("merged_pull_requests", 0),
                 "total_releases": stats.get("releases", {}).get("total_releases", 0),
                 # Languages
                 "languages": lang_stats.get("percentage_per_language", {}),
-                # Featured Projects
+                # Featured Projects (API-selected)
                 "featured_repos": featured_repos,
                 # Additional context
                 "last_updated": last_updated,
@@ -98,17 +132,20 @@ class ReadmeEngine:
             logger.error(f"Failed to prepare data for README: {e}")
             raise ELSTRIXError(f"Data preparation failed: {e}") from e
 
-    def render(self) -> str:
+    def render(self, update_timestamp: bool = True) -> str:
         """Render the README markdown."""
         try:
             logger.info("Loading README template...")
             template = self.env.get_template("README.template.md")
 
             logger.info("Rendering README content...")
-            context = self._prepare_data()
+            try:
+                context = self._prepare_data(update_timestamp=update_timestamp)
+            except TypeError:
+                # Preserve compatibility if _prepare_data is mocked without arguments in tests
+                context = self._prepare_data()
             content = template.render(**context)
 
-            # Simple Markdown validations could go here
             if not content.strip():
                 raise ELSTRIXError("Rendered README is empty.")
 
@@ -142,11 +179,11 @@ class ReadmeEngine:
             logger.error(f"Failed to write README.md: {e}")
             raise ELSTRIXError(f"Write failure: {e}") from e
 
-    def run(self) -> None:
+    def run(self, update_timestamp: bool = True) -> None:
         """Execute the README generation pipeline."""
         logger.info("--- PHASE 06: README GENERATOR ENGINE ---")
         try:
-            content = self.render()
+            content = self.render(update_timestamp=update_timestamp)
             self.save(content)
             logger.info("--- PHASE 06 COMPLETED ---")
         except ELSTRIXError as e:

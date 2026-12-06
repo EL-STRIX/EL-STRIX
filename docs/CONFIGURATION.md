@@ -13,13 +13,16 @@ These fields drive the main text on your profile banners and terminal headers.
 - **`username`**: Your GitHub handle (e.g., `"EL-STRIX"`).
 - **`name`**: Your full name or alias.
 - **`terminal_header`**: The text that appears at the top of your terminal-style banners (e.g., `"sujay@EL-STRIX"`).
+- **`role`**: A concise one-line professional identity shown beneath the terminal header.
 - **`bio`**: A short, punchy description of what you do.
 - **`location`**: Where you're based in the world.
 - **`company`**: Where you currently work (leave empty `""` if not applicable).
 - **`website`**: A link to your personal site or main project.
 - **`email`**: Your professional contact email.
-- **`linkedin`**: Your LinkedIn username or display name.
-- **`portfolio`**: Link to your portfolio (or `"Coming Soon"`!).
+- **`linkedin`**: Your LinkedIn display name.
+- **`linkedin_url`**: Full URL to your LinkedIn profile.
+- **`portfolio`**: Portfolio status label (e.g., `"Released"`).
+- **`portfolio_url`**: Full URL to your live portfolio site.
 
 ### 💻 Tech Stack
 This array allows you to categorize and list the technologies you work with. It's rendered into the beautiful tech cards on your profile.
@@ -38,12 +41,15 @@ Showcase what you're actively working on.
 ```json
 "featured_projects": [
   {
-    "name": "Finzo Banking System",
-    "status": "Development Phase"
+    "name": "Finzo",
+    "description": "Core banking platform with role-based portals, KYC workflows, and double-entry ledger.",
+    "stack": "PHP, MySQL, JavaScript, Tailwind CSS",
+    "status": "Released",
+    "url": "https://github.com/EL-STRIX/Finzo"
   }
 ]
 ```
-The `status` helps visitors know if a project is completed, in planning, or actively being built.
+The `status` helps visitors know if a project is `Released`, `In Development`, `Planned`, or `Archived`.
 
 ---
 

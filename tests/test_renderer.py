@@ -2,7 +2,9 @@
 
 import os
 import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
+
 import pytest
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../scripts")))
@@ -35,8 +37,24 @@ def test_render_line_escaping() -> None:
     assert "&lt;script&gt;alert('xss')&lt;/script&gt;&amp;" in line
 
 
-def test_render_execution(mocker, tmp_path) -> None:
-    """Test full render loop with mock paths."""
+def test_render_line_with_safe_links() -> None:
+    """Test that valid URLs render <a> wrappers and unsafe schemes are ignored."""
+    renderer = SVGRenderer(output_dir="tmp")
+    safe_line = renderer._render_line(
+        [("Finzo", "#e3b341", "https://github.com/EL-STRIX/Finzo")],
+        y=50,
+    )
+    assert '<a href="https://github.com/EL-STRIX/Finzo" target="_blank">' in safe_line
+
+    unsafe_line = renderer._render_line(
+        [("Bad", "#e3b341", "javascript:alert(1)")],
+        y=50,
+    )
+    assert "<a " not in unsafe_line
+
+
+def test_render_execution(mocker, tmp_path: Path) -> None:
+    """Test full render loop outputs valid XML SVGs without LOC."""
     out_dir = tmp_path / "svg_out"
     out_dir.mkdir()
 
@@ -44,13 +62,40 @@ def test_render_execution(mocker, tmp_path) -> None:
     mocker.patch("renderer.PathManager.GENERATED_SVG_DIR", new=tmp_path)
 
     renderer = SVGRenderer(output_dir=str(out_dir))
+    renderer.stats = {
+        "repositories": {
+            "repository_count": 8,
+            "public_repository_count": 6,
+            "private_repository_count": 2,
+        },
+        "stars": {"total_stars": 23},
+        "commits": {"total_commits": 1849},
+        "contributions": {
+            "total_contributions": 1989,
+            "current_streak": 97,
+            "longest_streak": 97,
+        },
+        "pull_requests": {"total_pull_requests": 127, "merged_pull_requests": 109},
+        "profile": {"total_followers": 14},
+    }
     renderer.render()
 
-    assert (out_dir / "light.svg").exists()
-    assert (out_dir / "dark.svg").exists()
+    light_svg = out_dir / "light.svg"
+    dark_svg = out_dir / "dark.svg"
+    assert light_svg.exists()
+    assert dark_svg.exists()
+
+    for svg_file in (light_svg, dark_svg):
+        content = svg_file.read_text(encoding="utf-8")
+        ET.fromstring(content)
+        assert "Lines of Code" not in content
+        assert "1,849" in content
+        assert "{Merged: 109}" in content
+        assert "97 days" in content
+        assert "Followers:" in content
 
 
-def test_render_failure_raises_error(mocker, tmp_path) -> None:
+def test_render_failure_raises_error(mocker, tmp_path: Path) -> None:
     """Test error handling when writing SVG fails."""
     mocker.patch("renderer.PathManager.GENERATED_STATS_DIR", new=tmp_path)
     mocker.patch("renderer.PathManager.GENERATED_SVG_DIR", new=tmp_path)

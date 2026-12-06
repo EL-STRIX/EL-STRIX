@@ -45,22 +45,25 @@ def initialize() -> None:
         sys.exit(1)
 
 
-def run_phase_02():
+def run_phase_02() -> bool:
     """Execute Phase 02: GitHub Data Engine."""
     try:
         logger.info("--- PHASE 02: GITHUB DATA ENGINE ---")
         engine = DataEngine()
         engine.run_all()
         logger.info("--- PHASE 02 COMPLETED ---")
+        return True
     except ELSTRIXError as e:
         logger.warning(f"Phase 02 Skipped: {e}")
         logger.warning("Renderer will use previously cached statistics if available.")
+        return False
     except Exception as e:
         logger.warning(f"Phase 02 Skipped (unexpected): {e}")
         logger.warning("Renderer will use previously cached statistics if available.")
+        return False
 
 
-def run_phase_03():
+def run_phase_03() -> bool:
     """Execute Phase 03: Statistics Engine."""
     try:
         from stats import process_statistics
@@ -68,12 +71,15 @@ def run_phase_03():
         logger.info("--- PHASE 03: STATISTICS ENGINE ---")
         process_statistics()
         logger.info("--- PHASE 03 COMPLETED ---")
+        return True
     except ELSTRIXError as e:
         logger.warning(f"Phase 03 Skipped: {e}")
         logger.warning("Renderer will use previously cached statistics if available.")
+        return False
     except Exception as e:
         logger.warning(f"Phase 03 Skipped (unexpected): {e}")
         logger.warning("Renderer will use previously cached statistics if available.")
+        return False
 
 
 def run_phase_04():
@@ -106,13 +112,13 @@ def run_phase_05():
         sys.exit(1)
 
 
-def run_phase_06():
+def run_phase_06(update_timestamp: bool = True) -> None:
     """Execute Phase 06: README Generator Engine."""
     try:
         from readme_engine import ReadmeEngine
 
         engine = ReadmeEngine()
-        engine.run()
+        engine.run(update_timestamp=update_timestamp)
     except ELSTRIXError as e:
         logger.error(f"Phase 06 Failed: {e}")
         sys.exit(1)
@@ -139,11 +145,11 @@ def run_phase_07():
 def main():
     initialize()
     logger.info("EL-STRIX foundation is ready.")
-    run_phase_02()
-    run_phase_03()
+    data_ok = run_phase_02()
+    stats_ok = run_phase_03()
     run_phase_04()
     run_phase_05()
-    run_phase_06()
+    run_phase_06(update_timestamp=bool(data_ok and stats_ok))
     run_phase_07()
 
 

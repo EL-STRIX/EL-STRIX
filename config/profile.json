@@ -2,72 +2,94 @@
   "username": "EL-STRIX",
   "name": "Sujay Paul",
   "terminal_header": "sujay@EL-STRIX",
+  "role": "Software Developer | Full-Stack | Open to Internships",
   "bio": "Automated GitHub Profile Engine",
   "location": "Kolkata, West Bengal, India",
   "timezone": "Asia/Kolkata",
   "company": "",
-  "website": "",
+  "website": "https://portfolio-v1-0-zeta-seven.vercel.app/",
   "email": "sujaypaul892@gmail.com",
   "linkedin": "Sujay Paul",
+  "linkedin_url": "https://www.linkedin.com/in/sujay-paul-684537374/",
   "portfolio": "Released",
+  "portfolio_url": "https://portfolio-v1-0-zeta-seven.vercel.app/",
   "tech_stack": [
+    {
+      "name": "Primary Languages",
+      "value": "PHP, JavaScript, Python, C"
+    },
+    {
+      "name": "Additional Langs",
+      "value": "TypeScript"
+    },
+    {
+      "name": "Frontend",
+      "value": "HTML, CSS, React, Angular, Tailwind CSS"
+    },
+    {
+      "name": "Backend",
+      "value": "PHP, Node.js, Express.js, REST APIs"
+    },
+    {
+      "name": "Database",
+      "value": "MySQL, PostgreSQL, MongoDB"
+    },
+    {
+      "name": "Tools",
+      "value": "Git, GitHub, VS Code, JetBrains IDEs, Vercel"
+    },
+    {
+      "name": "DevOps & CI/CD",
+      "value": "GitHub Actions, CI/CD"
+    },
     {
       "name": "OS",
       "value": "Windows, Ubuntu"
     },
     {
-      "name": "Tooling",
-      "value": "VS Code, JetBrains IDEs"
-    },
-    {
-      "name": "Programming",
-      "value": "C, C++, Java, Go, Rust, Python, JS, PHP"
-    },
-    {
-      "name": "Frontend",
-      "value": "HTML, CSS, JS, Tailwind, Bootstrap, React"
-    },
-    {
-      "name": "Backend",
-      "value": "Node.js, Express"
-    },
-    {
-      "name": "Database",
-      "value": "MySQL, MongoDB"
-    },
-    {
-      "name": "DevOps",
-      "value": "Git, GitHub Actions, Vercel, CI/CD"
-    },
-    {
-      "name": "Languages",
+      "name": "Spoken",
       "value": "English, Bengali, Hindi"
     },
     {
       "name": "Status",
-      "value": "Open to Internship & Freelancing"
+      "value": "Open to Software Internships & Freelance"
     }
   ],
   "featured_projects": [
     {
+      "name": "Finzo",
+      "description": "Core banking platform with role-based portals, KYC workflows, and double-entry ledger.",
+      "stack": "PHP, MySQL, JavaScript, Tailwind CSS",
+      "status": "Released",
+      "url": "https://github.com/EL-STRIX/Finzo"
+    },
+    {
       "name": "C Games Collection",
-      "status": "Released"
+      "description": "Desktop mini-game suite with a unified GTK4 launcher and GLib score persistence.",
+      "stack": "C, GTK4, GLib, CSS",
+      "status": "Released",
+      "url": "https://github.com/EL-STRIX/C-GAMES-COLLECTION"
     },
     {
       "name": "CampusPlus",
-      "status": "Released"
-    },
-    {
-      "name": "Finzo",
-      "status": "Released"
+      "description": "Campus lab hardware fault reporting platform with duplicate detection and admin triage.",
+      "stack": "React, Node.js, Express.js, PostgreSQL, Prisma, Tailwind CSS",
+      "status": "Released",
+      "url": "https://github.com/EL-STRIX/CampusPlus"
     },
     {
       "name": "Docyra",
-      "status": "Released"
+      "description": "Multi-tenant clinic appointment platform with React patient portal and Angular ops.",
+      "stack": "React, Angular, Node.js, Express.js, MongoDB, Socket.IO",
+      "status": "Released",
+      "url": "https://github.com/EL-STRIX/Docyra"
     },
     {
       "name": "Smart Parking System",
-      "status": "Target Release: December 2026"
+      "description": "Smart parking solution with an admin web interface and a user-facing application.",
+      "stack": "",
+      "status": "In Development",
+      "url": ""
     }
   ]
 }
