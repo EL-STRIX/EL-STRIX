@@ -1,7 +1,8 @@
 """GitHub Statistics Engine for EL-STRIX."""
 
-from datetime import UTC, datetime, timedelta, timezone, tzinfo
+from datetime import UTC, date, datetime, timedelta, timezone, tzinfo
 from typing import Any
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from logger import logger
 from paths import PathManager
@@ -110,14 +111,13 @@ class StatisticsEngine:
         if not date_str:
             return None
         try:
-            return datetime.fromisoformat(date_str.replace("Z", "+00:00"))
+            return datetime.fromisoformat(date_str)
         except ValueError:
             return None
 
     def _get_user_timezone(self) -> tzinfo:
         """Resolve the user's timezone from profile configuration, environment, or default to IST/UTC."""
         import os
-        from zoneinfo import ZoneInfo
 
         tz_name = (
             self.profile_data.get("timezone")
@@ -125,11 +125,11 @@ class StatisticsEngine:
             or "Asia/Kolkata"
         )
         if str(tz_name).upper() in ("UTC", "Z", "GMT"):
-            return timezone.utc
+            return UTC
 
         try:
             return ZoneInfo(tz_name)
-        except Exception:
+        except (ZoneInfoNotFoundError, ValueError):
             return timezone(timedelta(hours=5, minutes=30))
 
     def _calculate_profile_stats(self) -> dict[str, Any]:
@@ -267,7 +267,7 @@ class StatisticsEngine:
 
         # Determine effective today for GitHub data (aligned with UTC and active commit dates)
         github_today = datetime.now(UTC).date()
-        active_dates = [datetime.strptime(d, "%Y-%m-%d").date() for d, c in unique_days.items() if c > 0]
+        active_dates = [date.fromisoformat(d) for d, c in unique_days.items() if c > 0]
         if active_dates and max(active_dates) > github_today:
             today = max(active_dates)
         else:
@@ -340,13 +340,13 @@ class StatisticsEngine:
         tz_today = datetime.now(user_tz).date()
 
         # Allow forward active dates if the API returned a future date (edge case)
-        active_dates = [datetime.strptime(d, "%Y-%m-%d").date() for d, c in unique_days.items() if c > 0]
+        active_dates = [date.fromisoformat(d) for d, c in unique_days.items() if c > 0]
         if active_dates and max(active_dates) > tz_today:
             today = max(active_dates)
         else:
             today = tz_today
 
-        all_dates = [datetime.strptime(d, "%Y-%m-%d").date() for d in unique_days]
+        all_dates = [date.fromisoformat(d) for d in unique_days]
         start_date = min(all_dates)
 
         # Build continuous daily contribution mapping from start_date to today
@@ -518,10 +518,9 @@ class StatisticsEngine:
                 # Check for latest release
                 for release in releases:
                     pub_date = self._parse_date(release.get("publishedAt"))
-                    if pub_date:
-                        if not latest_release_date or pub_date > latest_release_date:
-                            latest_release_date = pub_date
-                            latest_release_name = release.get("name") or release.get("tagName")
+                    if pub_date and (not latest_release_date or pub_date > latest_release_date):
+                        latest_release_date = pub_date
+                        latest_release_name = release.get("name") or release.get("tagName")
 
         return {
             "total_releases": total_releases,

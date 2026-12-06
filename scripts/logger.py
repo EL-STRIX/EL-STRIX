@@ -4,8 +4,10 @@ import logging
 import sys
 from datetime import datetime
 from logging.handlers import RotatingFileHandler
+from typing import ClassVar
 
 from constants import DEFAULT_LOG_LEVEL
+from exceptions import ELSTRIXError
 from paths import PathManager
 
 
@@ -22,7 +24,7 @@ class Colors:
 class ColorFormatter(logging.Formatter):
     """Custom formatter to add colors to console output."""
 
-    COLORS = {
+    COLORS: ClassVar[dict[int, str]] = {
         logging.DEBUG: Colors.DEBUG,
         logging.INFO: Colors.INFO,
         logging.WARNING: Colors.WARNING,
@@ -58,7 +60,8 @@ def setup_logger(name: str = "EL-STRIX", debug_mode: bool = False) -> logging.Lo
     try:
         PathManager.ensure_directories()  # Ensure logs dir exists
         log_file = (
-            PathManager.GENERATED_LOGS_DIR / f"el-strix_{datetime.now().strftime('%Y-%m-%d')}.log"
+            PathManager.GENERATED_LOGS_DIR
+            / f"el-strix_{datetime.now().astimezone().strftime('%Y-%m-%d')}.log"
         )
 
         file_handler = RotatingFileHandler(
@@ -73,7 +76,7 @@ def setup_logger(name: str = "EL-STRIX", debug_mode: bool = False) -> logging.Lo
         )
         file_handler.setFormatter(file_formatter)
         logger.addHandler(file_handler)
-    except Exception as e:
+    except (OSError, ELSTRIXError) as e:
         # Fallback if file logging fails (e.g., permissions)
         console_handler.setLevel(logging.WARNING)
         logger.warning(f"Failed to initialize file logger: {e}")

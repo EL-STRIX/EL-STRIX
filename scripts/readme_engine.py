@@ -4,7 +4,7 @@ import os
 import re
 from datetime import datetime, timedelta, timezone
 from typing import Any
-from zoneinfo import ZoneInfo
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 import jinja2
 from config_loader import ConfigLoader
@@ -45,7 +45,7 @@ class ReadmeEngine:
         tz_name = profile_cfg.get("timezone") or os.environ.get("TZ") or "Asia/Kolkata"
         try:
             user_tz = ZoneInfo(tz_name)
-        except Exception:
+        except (ZoneInfoNotFoundError, ValueError):
             user_tz = timezone(timedelta(hours=5, minutes=30))
 
         local_time = datetime.now(user_tz)

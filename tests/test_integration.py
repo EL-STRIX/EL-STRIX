@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../s
 
 from config_loader import ConfigLoader
 from env import EnvManager
-from exceptions import ConfigurationError
+from exceptions import ConfigurationError, EnvironmentConfigError
 from paths import PathManager
 
 
@@ -55,7 +55,7 @@ def test_env_manager_missing_vars(tmp_path, monkeypatch):
     monkeypatch.setenv("GITHUB_REPOSITORY", "user/repo")
 
     # When no valid GitHub token is configured, the manager should raise.
-    with pytest.raises(Exception):
+    with pytest.raises(EnvironmentConfigError):
         EnvManager.get_github_token()
 
     # But we can set it and it should pass

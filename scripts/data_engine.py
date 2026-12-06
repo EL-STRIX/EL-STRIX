@@ -3,6 +3,7 @@
 from typing import Any
 
 from env import EnvManager
+from exceptions import ELSTRIXError
 from github import GitHubClient
 from logger import logger
 from paths import PathManager
@@ -55,7 +56,7 @@ class DataEngine:
         profile = None
         try:
             profile = self.client.rest_request("GET", "/user")
-        except Exception as e:
+        except (ELSTRIXError, ValueError) as e:
             logger.info(f"Could not fetch authenticated user (/user): {e}")
 
         # If the token belongs to a bot (e.g. GitHub Actions default token) or another user,
@@ -84,7 +85,7 @@ class DataEngine:
         auth_user = None
         try:
             auth_user = self.client.rest_request("GET", "/user")
-        except Exception:
+        except (ELSTRIXError, ValueError):
             auth_user = None
 
         if isinstance(auth_user, dict) and (auth_user.get("login") or "").lower() == self.username.lower():
@@ -116,7 +117,7 @@ class DataEngine:
             created_at_str = datetime.now(UTC).isoformat()
 
         try:
-            created_date = datetime.fromisoformat(created_at_str.replace("Z", "+00:00"))
+            created_date = datetime.fromisoformat(created_at_str)
         except ValueError:
             created_date = datetime.now(UTC)
 
@@ -191,7 +192,7 @@ class DataEngine:
                 unified_contribs["restrictedContributionsCount"] += contribs.get(
                     "restrictedContributionsCount", 0
                 )
-            except Exception as e:
+            except (ELSTRIXError, KeyError, TypeError, ValueError) as e:
                 logger.error(f"Failed to fetch contributions for year {year}: {e}")
 
         # Sort weeks to ensure streak calculations are correct across year boundaries
@@ -266,7 +267,7 @@ class DataEngine:
                 batch_results = self.client.batch_rest_requests(
                     "GET", endpoints, max_workers=15, paginated=True
                 )
-                for endpoint, repo_prs in batch_results.items():
+                for repo_prs in batch_results.values():
                     if isinstance(repo_prs, list):
                         for pr in repo_prs:
                             if isinstance(pr, dict):

@@ -280,11 +280,11 @@ def test_calculate_trends_deduplication(mock_engine):
 
 
 def test_get_user_timezone(mock_engine, monkeypatch):
-    from datetime import timezone
+    from datetime import UTC
 
     mock_engine.profile_data = {"timezone": "UTC"}
     tz = mock_engine._get_user_timezone()
-    assert tz == timezone.utc
+    assert tz == UTC
 
     mock_engine.profile_data = {}
     monkeypatch.delenv("TZ", raising=False)

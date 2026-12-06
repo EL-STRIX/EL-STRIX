@@ -40,7 +40,7 @@ def initialize() -> None:
     except ELSTRIXError as e:
         logger.error(f"Initialization Failed: {e}")
         sys.exit(1)
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         logger.critical(f"Unexpected error during initialization: {e}", exc_info=True)
         sys.exit(1)
 
@@ -57,7 +57,7 @@ def run_phase_02() -> bool:
         logger.warning(f"Phase 02 Skipped: {e}")
         logger.warning("Renderer will use previously cached statistics if available.")
         return False
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         logger.warning(f"Phase 02 Skipped (unexpected): {e}")
         logger.warning("Renderer will use previously cached statistics if available.")
         return False
@@ -76,7 +76,7 @@ def run_phase_03() -> bool:
         logger.warning(f"Phase 03 Skipped: {e}")
         logger.warning("Renderer will use previously cached statistics if available.")
         return False
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         logger.warning(f"Phase 03 Skipped (unexpected): {e}")
         logger.warning("Renderer will use previously cached statistics if available.")
         return False
@@ -92,7 +92,7 @@ def run_phase_04():
     except ELSTRIXError as e:
         logger.error(f"Phase 04 Failed: {e}")
         sys.exit(1)
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         logger.critical(f"Unexpected error in Phase 04: {e}", exc_info=True)
         sys.exit(1)
 
@@ -107,7 +107,7 @@ def run_phase_05():
     except ELSTRIXError as e:
         logger.error(f"Phase 05 Failed: {e}")
         sys.exit(1)
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         logger.critical(f"Unexpected error in Phase 05: {e}", exc_info=True)
         sys.exit(1)
 
@@ -122,7 +122,7 @@ def run_phase_06(update_timestamp: bool = True) -> None:
     except ELSTRIXError as e:
         logger.error(f"Phase 06 Failed: {e}")
         sys.exit(1)
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         logger.critical(f"Unexpected error in Phase 06: {e}", exc_info=True)
         sys.exit(1)
 
@@ -137,7 +137,7 @@ def run_phase_07():
     except ELSTRIXError as e:
         logger.error(f"Phase 07 Failed: {e}")
         sys.exit(1)
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         logger.critical(f"Unexpected error in Phase 07: {e}", exc_info=True)
         sys.exit(1)
 

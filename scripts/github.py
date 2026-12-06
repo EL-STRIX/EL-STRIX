@@ -201,7 +201,7 @@ class GitHubClient:
                 endpoint = future_to_endpoint[future]
                 try:
                     results[endpoint] = future.result()
-                except Exception as e:
+                except (GitHubAPIError, RateLimitError, requests.RequestException, ValueError) as e:
                     logger.warning(f"Batch request failed for {endpoint}: {e}")
                     results[endpoint] = None
         return results

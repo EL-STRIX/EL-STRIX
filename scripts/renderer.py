@@ -46,7 +46,7 @@ class SVGRenderer:
 
         try:
             self.configs = ConfigLoader.load_all()
-        except Exception as e:
+        except (ELSTRIXError, OSError, ValueError) as e:
             logger.error(f"Failed to load configurations in Renderer: {e}")
             self.configs = {"theme": {}, "profile": {}, "skills": {}}
 
@@ -96,7 +96,7 @@ class SVGRenderer:
                 return "", height
 
             return content[start_idx + len(start_tag) : end_idx], height
-        except Exception as e:
+        except (OSError, ValueError) as e:
             logger.error(f"Error reading ASCII SVG content: {e}")
             return "", 0.0
 

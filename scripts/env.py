@@ -94,7 +94,7 @@ class EnvManager:
                     uname = profile.get("username")
                     if uname:
                         return uname
-        except Exception as e:
+        except (OSError, ValueError, TypeError) as e:
             logger.warning(f"Failed to read username from profile.json fallback: {e}")
 
         return "EL-STRIX"

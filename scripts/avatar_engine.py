@@ -7,7 +7,7 @@ import hashlib
 import json
 import math
 from pathlib import Path
-from typing import Any, cast
+from typing import Any, ClassVar, cast
 
 from config_loader import ConfigLoader
 from logger import logger
@@ -18,7 +18,7 @@ from PIL import Image, ImageFilter, ImageOps, ImageStat
 class ImageValidator:
     """Validates the downloaded avatar image."""
 
-    SUPPORTED_FORMATS = ["JPEG", "PNG", "WEBP", "MPO"]
+    SUPPORTED_FORMATS: ClassVar[list[str]] = ["JPEG", "PNG", "WEBP", "MPO"]
     MIN_DIMENSIONS = (50, 50)
     MAX_DIMENSIONS = (4096, 4096)
 
@@ -33,7 +33,7 @@ class ImageValidator:
                 img.verify()
                 return True
 
-        except Exception as e:
+        except (OSError, ValueError, EOFError) as e:
             logger.error(f"Image validation failed: {e}")
             return False
 
@@ -65,7 +65,7 @@ class ImagePreprocessor:
             import rembg
 
             return cast(Image.Image, rembg.remove(img, only_mask=True))
-        except Exception as e:
+        except (ImportError, OSError, RuntimeError, ValueError) as e:
             logger.warning(f"rembg background removal unavailable ({e}). Using luminance mask fallback.")
             if img.mode in ("RGBA", "LA") or (img.mode == "P" and "transparency" in img.info):
                 return img.convert("RGBA").split()[-1]
@@ -145,7 +145,7 @@ class ImagePreprocessor:
             edges = edges.filter(ImageFilter.MaxFilter(3))
 
             return {"rgb": subject_rgb, "mask": mask, "edges": edges}
-        except Exception as e:
+        except (OSError, ValueError, TypeError, ZeroDivisionError) as e:
             logger.error(f"Professional preprocessing failed: {e}")
             return None
 
@@ -356,7 +356,7 @@ class AvatarPipeline:
             with open(matrix_path, "w", encoding="utf-8") as f:
                 json.dump({"light": light_matrix, "dark": dark_matrix}, f)
             logger.info(f"Master ASCII matrix saved to {matrix_path}")
-        except Exception as e:
+        except (OSError, TypeError, ValueError) as e:
             logger.error(f"Failed to save ASCII matrix: {e}")
             return
 

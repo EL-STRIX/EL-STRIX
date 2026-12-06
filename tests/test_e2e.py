@@ -24,10 +24,7 @@ def test_full_pipeline_execution(mocker):
     mock_run_phase_07 = mocker.patch("main.run_phase_07")
 
     # Run the main pipeline
-    try:
-        main.main()
-    except Exception as e:
-        pytest.fail(f"Pipeline execution failed: {e}")
+    main.main()
 
     # Verify all phases were called
     mock_run_phase_02.assert_called_once()
