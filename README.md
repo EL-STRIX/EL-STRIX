@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796588670" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796588670" />
-  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796588670" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796588906" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796588906" />
+  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796588906" width="100%" />
 </picture>
 
 <div align="center">
@@ -46,17 +46,17 @@ Software Developer | Full-Stack | Open to Internships
 - **Smart Parking System** (`In Development`) — Smart parking solution with an admin web interface and a user-facing application.
 
 #### GitHub Statistics
-- **Repositories:** 8 (Public: 6, Private: 2)
+- **Repositories:** 13 (Public: 11, Private: 2)
 - **Stars Earned:** 23
-- **Commits:** 1,849 (Contributions: 1,989)
+- **Commits:** 1,866 (Contributions: 2,011)
 - **Pull Requests:** 127 (Merged: 109)
-- **Current Streak:** 97 days (Longest: 97 days)
-- **Followers:** 14
+- **Current Streak:** 116 days (Longest: 116 days)
+- **Followers:** 15
 
 </details>
 
 <div align="center">
 
-<sub>Last updated: 07 Dec 2026, 01:54 AM IST</sub>
+<sub>Last updated: 07 Dec 2026, 01:58 AM IST</sub>
 
 </div>

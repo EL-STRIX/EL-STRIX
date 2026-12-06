@@ -1,6 +1,6 @@
 {
   "contributionCalendar": {
-    "totalContributions": 2176,
+    "totalContributions": 2011,
     "weeks": [
       {
         "contributionDays": [
@@ -1997,11 +1997,11 @@
             "date": "2026-03-11"
           },
           {
-            "contributionCount": 48,
+            "contributionCount": 0,
             "date": "2026-03-12"
           },
           {
-            "contributionCount": 5,
+            "contributionCount": 0,
             "date": "2026-03-13"
           },
           {
@@ -2045,15 +2045,15 @@
       {
         "contributionDays": [
           {
-            "contributionCount": 4,
+            "contributionCount": 0,
             "date": "2026-03-22"
           },
           {
-            "contributionCount": 7,
+            "contributionCount": 0,
             "date": "2026-03-23"
           },
           {
-            "contributionCount": 11,
+            "contributionCount": 0,
             "date": "2026-03-24"
           },
           {
@@ -2077,11 +2077,11 @@
       {
         "contributionDays": [
           {
-            "contributionCount": 9,
+            "contributionCount": 0,
             "date": "2026-03-29"
           },
           {
-            "contributionCount": 7,
+            "contributionCount": 0,
             "date": "2026-03-30"
           },
           {
@@ -2089,11 +2089,11 @@
             "date": "2026-03-31"
           },
           {
-            "contributionCount": 7,
+            "contributionCount": 1,
             "date": "2026-04-01"
           },
           {
-            "contributionCount": 2,
+            "contributionCount": 0,
             "date": "2026-04-02"
           },
           {
@@ -2633,7 +2633,7 @@
             "date": "2026-07-28"
           },
           {
-            "contributionCount": 51,
+            "contributionCount": 43,
             "date": "2026-07-29"
           },
           {
@@ -2753,7 +2753,7 @@
             "date": "2026-08-23"
           },
           {
-            "contributionCount": 75,
+            "contributionCount": 6,
             "date": "2026-08-24"
           },
           {
@@ -3229,7 +3229,7 @@
       {
         "contributionDays": [
           {
-            "contributionCount": 0,
+            "contributionCount": 11,
             "date": "2026-12-06"
           },
           {
@@ -3348,10 +3348,10 @@
       }
     ]
   },
-  "totalCommitContributions": 1776,
+  "totalCommitContributions": 1787,
   "totalIssueContributions": 0,
   "totalPullRequestContributions": 127,
   "totalPullRequestReviewContributions": 1,
-  "restrictedContributionsCount": 255,
+  "restrictedContributionsCount": 79,
   "github_today": "2026-12-06"
 }

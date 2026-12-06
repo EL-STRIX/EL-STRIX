@@ -4,22 +4,22 @@
     "total_followers": 15,
     "total_following": 14,
     "profile_creation_date": "2025-03-21T15:07:47Z",
-    "days_since_account_creation": 624,
+    "days_since_account_creation": 625,
     "account_age_years": 1.71
   },
   "repositories": {
-    "repository_count": 14,
+    "repository_count": 13,
     "public_repository_count": 11,
-    "private_repository_count": 3,
+    "private_repository_count": 2,
     "archived_repository_count": 0,
     "forked_repository_count": 0,
-    "original_repository_count": 14,
+    "original_repository_count": 13,
     "active_repository_count": 12,
-    "repository_growth": 14
+    "repository_growth": 13
   },
   "stars": {
     "total_stars": 23,
-    "average_stars": 1.64,
+    "average_stars": 1.77,
     "most_starred_repository": "C-GAMES-COLLECTION",
     "least_starred_repository": "Wedding-Invitation",
     "star_ranking": [
@@ -68,7 +68,11 @@
         "stars": 0
       },
       {
-        "repository": "Slotara",
+        "repository": "Vibe-Check",
+        "stars": 0
+      },
+      {
+        "repository": "Wedding-Invitation",
         "stars": 0
       },
       {
@@ -81,7 +85,7 @@
       }
     ],
     "star_distribution": {
-      "0": 8,
+      "0": 7,
       "1-10": 6,
       "11-50": 0,
       "51-100": 0,
@@ -90,7 +94,7 @@
   },
   "forks": {
     "total_forks": 5,
-    "average_forks": 0.36,
+    "average_forks": 0.38,
     "most_forked_repository": "Docyra",
     "repository_fork_rankings": [
       {
@@ -138,7 +142,11 @@
         "forks": 0
       },
       {
-        "repository": "Slotara",
+        "repository": "Vibe-Check",
+        "forks": 0
+      },
+      {
+        "repository": "Wedding-Invitation",
         "forks": 0
       },
       {
@@ -152,31 +160,31 @@
     ]
   },
   "commits": {
-    "total_commits": 2031,
-    "public_commits": 1776,
-    "total_git_commits": 2760,
-    "recent_commits": 303,
-    "commit_frequency": 10.1,
+    "total_commits": 1866,
+    "public_commits": 1787,
+    "total_git_commits": 2771,
+    "recent_commits": 314,
+    "commit_frequency": 10.47,
     "commits_per_repository": {
       "LUMINA": 25,
       "Portfolio-V2.0": 8,
-      "C-GAMES-COLLECTION": 192,
+      "C-GAMES-COLLECTION": 193,
       "Faculty-Subject-Allocation": 25,
-      "Finzo": 1558,
+      "Finzo": 1559,
       "Slotara": 69,
       "Portfolio-V1.0": 20,
-      "EL-STRIX": 475,
-      "CampusPlus": 68,
+      "EL-STRIX": 477,
+      "CampusPlus": 70,
       "SHIPYAED": 30,
       "ShadowFox_Personal_Portfolio": 2,
       "ShadowFox_Aura_Skincare": 5,
-      "Docyra": 150,
-      "Vibe-Check": 28,
-      "IMDB-Clone": 67,
+      "Docyra": 151,
+      "ML-Project": 3,
+      "Wedding-Invitation": 3,
       "Automated-Resume-Parser": 14,
       "Resume-Job-Matching": 18,
-      "Wedding-Invitation": 3,
-      "ML-Project": 3
+      "IMDB-Clone": 70,
+      "Vibe-Check": 29
     },
     "commit_timeline": [
       {
@@ -301,66 +309,66 @@
       },
       {
         "date": "2026-12-06",
-        "commits": 0
+        "commits": 11
       }
     ]
   },
   "contributions": {
-    "total_contributions": 2176,
+    "total_contributions": 2011,
     "max_daily_contributions": 104,
-    "current_streak": 115,
-    "longest_streak": 115,
-    "yearly_contributions": 2176
+    "current_streak": 116,
+    "longest_streak": 116,
+    "yearly_contributions": 2011
   },
   "loc": {
-    "total_lines": 1758528,
-    "additions": 1758528,
-    "deletions": 1352321,
-    "net_lines": 406207
+    "total_lines": 1760014,
+    "additions": 1760014,
+    "deletions": 1352899,
+    "net_lines": 407115
   },
   "languages": {
     "languages_used": 7,
-    "total_bytes": 57812992,
+    "total_bytes": 57533440,
     "most_used_language": "PHP",
     "percentage_per_language": {
-      "PHP": 38.48,
-      "JavaScript": 34.42,
-      "HTML": 9.54,
-      "Python": 6.85,
-      "TypeScript": 5.69,
-      "C": 3.97,
+      "PHP": 38.67,
+      "JavaScript": 33.45,
+      "HTML": 9.58,
+      "Python": 7.5,
+      "TypeScript": 5.75,
+      "C": 3.99,
       "Jupyter Notebook": 1.05
     },
     "language_ranking": [
       {
         "language": "PHP",
-        "bytes": 22248448,
-        "percentage": 38.48
+        "bytes": 22249472,
+        "percentage": 38.67
       },
       {
         "language": "JavaScript",
-        "bytes": 19901440,
-        "percentage": 34.42
+        "bytes": 19247104,
+        "percentage": 33.45
       },
       {
         "language": "HTML",
         "bytes": 5513216,
-        "percentage": 9.54
+        "percentage": 9.58
       },
       {
         "language": "Python",
-        "bytes": 3958784,
-        "percentage": 6.85
+        "bytes": 4315136,
+        "percentage": 7.5
       },
       {
         "language": "TypeScript",
-        "bytes": 3291136,
-        "percentage": 5.69
+        "bytes": 3307520,
+        "percentage": 5.75
       },
       {
         "language": "C",
-        "bytes": 2293760,
-        "percentage": 3.97
+        "bytes": 2294784,
+        "percentage": 3.99
       },
       {
         "language": "Jupyter Notebook",
@@ -370,7 +378,7 @@
     ]
   },
   "activity": {
-    "most_recently_updated_repository": "EL-STRIX",
+    "most_recently_updated_repository": "Vibe-Check",
     "recently_created_repository": "ML-Project",
     "oldest_repository": "Finzo",
     "most_active_repository": null,
@@ -429,7 +437,7 @@
     },
     {
       "name": "Docyra",
-      "description": "A modern healthcare platform for booking doctor appointments and managing partner clinics with live scheduling. Patient portal- https://docyra-murex.vercel.app/  and doctor, clinic admin and Admin portal- https://docyra-portal.vercel.app/",
+      "description": "A modern healthcare platform for booking doctor appointments and managing partner clinics with live scheduling. Patient portal- https://docyra-murex.vercel.app/ and doctor, clinic admin and Admin portal- https://docyra-portal.vercel.app/",
       "url": "https://github.com/EL-STRIX/Docyra",
       "language": "JavaScript",
       "stars": "3"
@@ -446,7 +454,7 @@
     "repository_growth": [
       {
         "year": "2026",
-        "count": 14
+        "count": 13
       }
     ],
     "star_growth": [],
@@ -706,7 +714,7 @@
       },
       {
         "date": "2026-03-08",
-        "commits": 53
+        "commits": 0
       },
       {
         "date": "2026-03-15",
@@ -714,11 +722,11 @@
       },
       {
         "date": "2026-03-22",
-        "commits": 22
+        "commits": 0
       },
       {
         "date": "2026-03-29",
-        "commits": 36
+        "commits": 12
       },
       {
         "date": "2026-04-05",
@@ -786,7 +794,7 @@
       },
       {
         "date": "2026-07-26",
-        "commits": 272
+        "commits": 264
       },
       {
         "date": "2026-08-02",
@@ -802,7 +810,7 @@
       },
       {
         "date": "2026-08-23",
-        "commits": 196
+        "commits": 127
       },
       {
         "date": "2026-08-30",
@@ -862,7 +870,7 @@
       },
       {
         "date": "2026-12-06",
-        "commits": 0
+        "commits": 11
       }
     ]
   },
@@ -870,12 +878,12 @@
     "latest_commit": null,
     "latest_repository": "ML-Project",
     "latest_release": "v5.0.1",
-    "latest_update": "EL-STRIX"
+    "latest_update": "Vibe-Check"
   },
   "summary": {
-    "repository_summary": "Creator of 14 repositories.",
+    "repository_summary": "Creator of 13 repositories.",
     "language_summary": "Primary language is PHP.",
-    "activity_summary": "Most recently working on EL-STRIX.",
+    "activity_summary": "Most recently working on Vibe-Check.",
     "community_summary": "Received 23 stars across all projects."
   }
 }

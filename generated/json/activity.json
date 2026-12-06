@@ -1,5 +1,31 @@
 [
   {
+    "id": "29322780958",
+    "type": "PushEvent",
+    "actor": {
+      "id": 204368226,
+      "login": "EL-STRIX",
+      "display_login": "EL-STRIX",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/EL-STRIX",
+      "avatar_url": "https://avatars.githubusercontent.com/u/204368226?"
+    },
+    "repo": {
+      "id": 1312717179,
+      "name": "EL-STRIX/EL-STRIX",
+      "url": "https://api.github.com/repos/EL-STRIX/EL-STRIX"
+    },
+    "payload": {
+      "repository_id": 1312717179,
+      "push_id": 53361757027,
+      "ref": "refs/heads/main",
+      "head": "b2b4226a7e3a4a660ac12891e8894938823927b5",
+      "before": "bdab85ec71b98e2423a271fbc8a8d8c10bfd215d"
+    },
+    "public": true,
+    "created_at": "2026-12-06T05:00:16Z"
+  },
+  {
     "id": "29247628200",
     "type": "PushEvent",
     "actor": {
@@ -491,7 +517,7 @@
       "ref_type": "branch",
       "full_ref": "refs/heads/main",
       "master_branch": "main",
-      "description": "This is a Front-end based project of IMDB clone.",
+      "description": "This is a Front-end based clone project of IMDB.",
       "pusher_type": "user"
     },
     "public": true,

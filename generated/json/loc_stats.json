@@ -240,10 +240,10 @@
     ]
   },
   "C-GAMES-COLLECTION": {
-    "total_commits": 192,
-    "total_lines": 112106,
-    "additions": 112106,
-    "deletions": 106612,
+    "total_commits": 193,
+    "total_lines": 112108,
+    "additions": 112108,
+    "deletions": 106614,
     "net_lines": 5494,
     "weeks": [
       {
@@ -572,9 +572,9 @@
       },
       {
         "w": 1796515200,
-        "a": 0,
-        "d": 0,
-        "c": 0
+        "a": 2,
+        "d": 2,
+        "c": 1
       }
     ]
   },
@@ -768,10 +768,10 @@
     ]
   },
   "Finzo": {
-    "total_commits": 1558,
-    "total_lines": 606334,
-    "additions": 606334,
-    "deletions": 519176,
+    "total_commits": 1559,
+    "total_lines": 606336,
+    "additions": 606336,
+    "deletions": 519178,
     "net_lines": 87158,
     "weeks": [
       {
@@ -986,9 +986,9 @@
       },
       {
         "w": 1796515200,
-        "a": 0,
-        "d": 0,
-        "c": 0
+        "a": 2,
+        "d": 2,
+        "c": 1
       }
     ]
   },
@@ -1215,11 +1215,11 @@
     ]
   },
   "EL-STRIX": {
-    "total_commits": 475,
-    "total_lines": 629769,
-    "additions": 629769,
-    "deletions": 586330,
-    "net_lines": 43439,
+    "total_commits": 477,
+    "total_lines": 630370,
+    "additions": 630370,
+    "deletions": 586867,
+    "net_lines": 43503,
     "weeks": [
       {
         "w": 1785024000,
@@ -1331,18 +1331,24 @@
       },
       {
         "w": 1795910400,
-        "a": 2120,
-        "d": 1838,
-        "c": 6
+        "a": 2379,
+        "d": 2097,
+        "c": 7
+      },
+      {
+        "w": 1796515200,
+        "a": 342,
+        "d": 278,
+        "c": 1
       }
     ]
   },
   "CampusPlus": {
-    "total_commits": 68,
-    "total_lines": 56023,
-    "additions": 56023,
-    "deletions": 10040,
-    "net_lines": 45983,
+    "total_commits": 70,
+    "total_lines": 56113,
+    "additions": 56113,
+    "deletions": 10068,
+    "net_lines": 46045,
     "weeks": [
       {
         "w": 1786838400,
@@ -1442,9 +1448,9 @@
       },
       {
         "w": 1796515200,
-        "a": 0,
-        "d": 0,
-        "c": 0
+        "a": 90,
+        "d": 28,
+        "c": 2
       }
     ]
   },
@@ -1626,11 +1632,11 @@
     ]
   },
   "Docyra": {
-    "total_commits": 150,
-    "total_lines": 174419,
-    "additions": 174419,
-    "deletions": 84073,
-    "net_lines": 90346,
+    "total_commits": 151,
+    "total_lines": 174433,
+    "additions": 174433,
+    "deletions": 84077,
+    "net_lines": 90356,
     "weeks": [
       {
         "w": 1789257600,
@@ -1703,69 +1709,63 @@
         "a": 0,
         "d": 0,
         "c": 0
+      },
+      {
+        "w": 1796515200,
+        "a": 14,
+        "d": 4,
+        "c": 1
       }
     ]
   },
-  "Vibe-Check": {
-    "total_commits": 28,
-    "total_lines": 7066,
-    "additions": 7066,
-    "deletions": 2015,
-    "net_lines": 5051,
+  "ML-Project": {
+    "total_commits": 3,
+    "total_lines": 2,
+    "additions": 2,
+    "deletions": 1,
+    "net_lines": 1,
     "weeks": [
-      {
-        "w": 1794700800,
-        "a": 7066,
-        "d": 2015,
-        "c": 28
-      },
       {
         "w": 1795305600,
-        "a": 0,
-        "d": 0,
-        "c": 0
-      },
-      {
-        "w": 1795910400,
-        "a": 0,
-        "d": 0,
-        "c": 0
-      }
-    ]
-  },
-  "IMDB-Clone": {
-    "total_commits": 67,
-    "total_lines": 27969,
-    "additions": 27969,
-    "deletions": 3310,
-    "net_lines": 24659,
-    "weeks": [
-      {
-        "w": 1793491200,
-        "a": 8000,
-        "d": 76,
+        "a": 2,
+        "d": 1,
         "c": 3
       },
       {
-        "w": 1794096000,
+        "w": 1795910400,
         "a": 0,
         "d": 0,
         "c": 0
       },
       {
-        "w": 1794700800,
+        "w": 1796515200,
         "a": 0,
         "d": 0,
         "c": 0
-      },
+      }
+    ]
+  },
+  "Wedding-Invitation": {
+    "total_commits": 3,
+    "total_lines": 4845,
+    "additions": 4845,
+    "deletions": 45,
+    "net_lines": 4800,
+    "weeks": [
       {
         "w": 1795305600,
-        "a": 19969,
-        "d": 3234,
-        "c": 64
+        "a": 4845,
+        "d": 45,
+        "c": 3
       },
       {
         "w": 1795910400,
+        "a": 0,
+        "d": 0,
+        "c": 0
+      },
+      {
+        "w": 1796515200,
         "a": 0,
         "d": 0,
         "c": 0
@@ -1814,18 +1814,36 @@
       }
     ]
   },
-  "Wedding-Invitation": {
-    "total_commits": 3,
-    "total_lines": 4845,
-    "additions": 4845,
-    "deletions": 45,
-    "net_lines": 4800,
+  "IMDB-Clone": {
+    "total_commits": 70,
+    "total_lines": 28072,
+    "additions": 28072,
+    "deletions": 3315,
+    "net_lines": 24757,
     "weeks": [
       {
-        "w": 1795305600,
-        "a": 4845,
-        "d": 45,
+        "w": 1793491200,
+        "a": 8000,
+        "d": 76,
         "c": 3
+      },
+      {
+        "w": 1794096000,
+        "a": 0,
+        "d": 0,
+        "c": 0
+      },
+      {
+        "w": 1794700800,
+        "a": 0,
+        "d": 0,
+        "c": 0
+      },
+      {
+        "w": 1795305600,
+        "a": 19969,
+        "d": 3234,
+        "c": 64
       },
       {
         "w": 1795910400,
@@ -1835,24 +1853,30 @@
       },
       {
         "w": 1796515200,
-        "a": 0,
-        "d": 0,
-        "c": 0
+        "a": 103,
+        "d": 5,
+        "c": 3
       }
     ]
   },
-  "ML-Project": {
-    "total_commits": 3,
-    "total_lines": 2,
-    "additions": 2,
-    "deletions": 1,
-    "net_lines": 1,
+  "Vibe-Check": {
+    "total_commits": 29,
+    "total_lines": 7740,
+    "additions": 7740,
+    "deletions": 2015,
+    "net_lines": 5725,
     "weeks": [
       {
+        "w": 1794700800,
+        "a": 7066,
+        "d": 2015,
+        "c": 28
+      },
+      {
         "w": 1795305600,
-        "a": 2,
-        "d": 1,
-        "c": 3
+        "a": 0,
+        "d": 0,
+        "c": 0
       },
       {
         "w": 1795910400,
@@ -1862,9 +1886,9 @@
       },
       {
         "w": 1796515200,
-        "a": 0,
+        "a": 674,
         "d": 0,
-        "c": 0
+        "c": 1
       }
     ]
   }
