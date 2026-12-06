@@ -144,11 +144,11 @@
     ]
   },
   "commits": {
-    "total_commits": 1873,
-    "public_commits": 1794,
-    "total_git_commits": 2778,
-    "recent_commits": 320,
-    "commit_frequency": 10.67,
+    "total_commits": 1875,
+    "public_commits": 1796,
+    "total_git_commits": 2780,
+    "recent_commits": 322,
+    "commit_frequency": 10.73,
     "commits_per_repository": {
       "LUMINA": 25,
       "Portfolio-V2.0": 8,
@@ -157,7 +157,7 @@
       "Finzo": 1559,
       "Slotara": 69,
       "Portfolio-V1.0": 20,
-      "EL-STRIX": 484,
+      "EL-STRIX": 486,
       "CampusPlus": 70,
       "SHIPYAED": 30,
       "ShadowFox_Personal_Portfolio": 2,
@@ -289,37 +289,37 @@
       },
       {
         "date": "2026-12-06",
-        "commits": 11
+        "commits": 12
       },
       {
         "date": "2026-12-07",
-        "commits": 7
+        "commits": 8
       }
     ]
   },
   "contributions": {
-    "total_contributions": 2018,
+    "total_contributions": 2020,
     "max_daily_contributions": 104,
     "current_streak": 117,
     "longest_streak": 117,
-    "yearly_contributions": 2018
+    "yearly_contributions": 2020
   },
   "loc": {
-    "total_lines": 1766631,
-    "additions": 1766631,
-    "deletions": 1359235,
-    "net_lines": 407396
+    "total_lines": 1770840,
+    "additions": 1770840,
+    "deletions": 1363424,
+    "net_lines": 407416
   },
   "languages": {
     "languages_used": 7,
-    "total_bytes": 57533440,
+    "total_bytes": 57584640,
     "most_used_language": "PHP",
     "percentage_per_language": {
-      "PHP": 38.67,
-      "JavaScript": 33.45,
-      "HTML": 9.58,
-      "Python": 7.5,
-      "TypeScript": 5.75,
+      "PHP": 38.64,
+      "JavaScript": 33.42,
+      "HTML": 9.57,
+      "Python": 7.58,
+      "TypeScript": 5.74,
       "C": 3.99,
       "Jupyter Notebook": 1.05
     },
@@ -327,27 +327,27 @@
       {
         "language": "PHP",
         "bytes": 22249472,
-        "percentage": 38.67
+        "percentage": 38.64
       },
       {
         "language": "JavaScript",
         "bytes": 19247104,
-        "percentage": 33.45
+        "percentage": 33.42
       },
       {
         "language": "HTML",
         "bytes": 5513216,
-        "percentage": 9.58
+        "percentage": 9.57
       },
       {
         "language": "Python",
-        "bytes": 4315136,
-        "percentage": 7.5
+        "bytes": 4366336,
+        "percentage": 7.58
       },
       {
         "language": "TypeScript",
         "bytes": 3307520,
-        "percentage": 5.75
+        "percentage": 5.74
       },
       {
         "language": "C",
@@ -854,7 +854,7 @@
       },
       {
         "date": "2026-12-06",
-        "commits": 18
+        "commits": 20
       }
     ]
   },
