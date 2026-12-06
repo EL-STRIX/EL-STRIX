@@ -91,6 +91,20 @@
       "stack": "React, Angular, Node.js, Express.js, MongoDB, Socket.IO",
       "status": "Released",
       "url": "https://github.com/EL-STRIX/Docyra"
+    },
+    {
+      "name": "IMDb Clone",
+      "description": "Movie discovery platform with instant search, reviews, and offline-first IndexedDB watchlist.",
+      "stack": "Next.js, TypeScript, React, Tailwind CSS, TanStack Query, IndexedDB",
+      "status": "Released",
+      "url": "https://github.com/EL-STRIX/IMDB-Clone"
+    },
+    {
+      "name": "Vibe Check",
+      "description": "GitHub profile analyzer generating deterministic vibe scores, dev titles, and shareable cards.",
+      "stack": "HTML, CSS, JavaScript, Node.js, GitHub REST & GraphQL APIs",
+      "status": "Released",
+      "url": "https://github.com/EL-STRIX/Vibe-Check"
     }
   ]
 }

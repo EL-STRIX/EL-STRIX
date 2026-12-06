@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="0 0 1860 1628"
-     width="1860" height="1628">
+     viewBox="0 0 1860 1892"
+     width="1860" height="1892">
 
   <!-- Background -->
   <rect width="100%" height="100%" fill="#0d1117" rx="10"/>
@@ -115,10 +115,18 @@
 <text x="50" y="1350" xml:space="preserve" font-size="28"><tspan fill="#c9d1d9">Multi-tenant clinic appointment platform with React patient portal and Angular ops.</tspan></text>
 <text x="50" y="1392" xml:space="preserve" font-size="28"><tspan fill="#4d5566">Stack: </tspan><tspan fill="#c9d1d9">React, Angular, Node.js, Express.js, MongoDB, Socket.IO</tspan></text>
 <text x="1805" y="1392" text-anchor="end" xml:space="preserve" font-size="28"><a href="https://github.com/EL-STRIX/Docyra" target="_blank"><tspan fill="#79c0ff">[Repo: EL-STRIX/Docyra]</tspan></a></text>
-<text x="0" y="1440" xml:space="preserve" font-size="28" font-weight="700"><tspan fill="#c9d1d9">- GitHub Stats </tspan><tspan fill="#4d5566">──────────────────────────────────────────────────────────────────────────────────────────────────────</tspan></text>
-<text x="0" y="1482" xml:space="preserve" font-size="28"><tspan fill="#4d5566">. </tspan><tspan fill="#e3b341">Repositories: </tspan><tspan fill="#4d5566">............. </tspan><tspan fill="#c9d1d9">13 </tspan><tspan fill="#e3b341">{Public: 11, Private: 2} </tspan><tspan fill="#4d5566">| </tspan><tspan fill="#e3b341">Stars Earned: </tspan><tspan fill="#4d5566">........................................ </tspan><tspan fill="#c9d1d9">23</tspan></text>
-<text x="0" y="1524" xml:space="preserve" font-size="28"><tspan fill="#4d5566">. </tspan><tspan fill="#e3b341">Commits: </tspan><tspan fill="#4d5566">................. </tspan><tspan fill="#c9d1d9">1,866 </tspan><tspan fill="#e3b341">{Contributions: 2,011} </tspan><tspan fill="#4d5566">| </tspan><tspan fill="#e3b341">Pull Requests: </tspan><tspan fill="#4d5566">........................ </tspan><tspan fill="#c9d1d9">127 </tspan><tspan fill="#e3b341">{Merged: 109}</tspan></text>
-<text x="0" y="1566" xml:space="preserve" font-size="28"><tspan fill="#4d5566">. </tspan><tspan fill="#e3b341">Current Streak: </tspan><tspan fill="#4d5566">.......... </tspan><tspan fill="#c9d1d9">116 days </tspan><tspan fill="#e3b341">{Longest: 116 days} </tspan><tspan fill="#4d5566">| </tspan><tspan fill="#e3b341">Followers: </tspan><tspan fill="#4d5566">........................................... </tspan><tspan fill="#c9d1d9">15</tspan></text>
+<text x="0" y="1440" xml:space="preserve" font-size="28" font-weight="700"><tspan fill="#4d5566">. </tspan><a href="https://github.com/EL-STRIX/IMDB-Clone" target="_blank"><tspan fill="#e3b341">IMDb Clone: </tspan></a><tspan fill="#4d5566">............................................................................................ </tspan><tspan fill="#7ee787">[Released]</tspan></text>
+<text x="50" y="1482" xml:space="preserve" font-size="28"><tspan fill="#c9d1d9">Movie discovery platform with instant search, reviews, and offline-first IndexedDB watchlist.</tspan></text>
+<text x="50" y="1524" xml:space="preserve" font-size="28"><tspan fill="#4d5566">Stack: </tspan><tspan fill="#c9d1d9">Next.js, TypeScript, React, Tailwind CSS, TanStack Query, IndexedDB</tspan></text>
+<text x="1805" y="1524" text-anchor="end" xml:space="preserve" font-size="28"><a href="https://github.com/EL-STRIX/IMDB-Clone" target="_blank"><tspan fill="#79c0ff">[Repo: EL-STRIX/IMDB-Clone]</tspan></a></text>
+<text x="0" y="1572" xml:space="preserve" font-size="28" font-weight="700"><tspan fill="#4d5566">. </tspan><a href="https://github.com/EL-STRIX/Vibe-Check" target="_blank"><tspan fill="#e3b341">Vibe Check: </tspan></a><tspan fill="#4d5566">............................................................................................ </tspan><tspan fill="#7ee787">[Released]</tspan></text>
+<text x="50" y="1614" xml:space="preserve" font-size="28"><tspan fill="#c9d1d9">GitHub profile analyzer generating deterministic vibe scores, dev titles, and shareable cards.</tspan></text>
+<text x="50" y="1656" xml:space="preserve" font-size="28"><tspan fill="#4d5566">Stack: </tspan><tspan fill="#c9d1d9">HTML, CSS, JavaScript, Node.js, GitHub REST &amp; GraphQL APIs</tspan></text>
+<text x="1805" y="1656" text-anchor="end" xml:space="preserve" font-size="28"><a href="https://github.com/EL-STRIX/Vibe-Check" target="_blank"><tspan fill="#79c0ff">[Repo: EL-STRIX/Vibe-Check]</tspan></a></text>
+<text x="0" y="1704" xml:space="preserve" font-size="28" font-weight="700"><tspan fill="#c9d1d9">- GitHub Stats </tspan><tspan fill="#4d5566">──────────────────────────────────────────────────────────────────────────────────────────────────────</tspan></text>
+<text x="0" y="1746" xml:space="preserve" font-size="28"><tspan fill="#4d5566">. </tspan><tspan fill="#e3b341">Repositories: </tspan><tspan fill="#4d5566">............. </tspan><tspan fill="#c9d1d9">13 </tspan><tspan fill="#e3b341">{Public: 11, Private: 2} </tspan><tspan fill="#4d5566">| </tspan><tspan fill="#e3b341">Stars Earned: </tspan><tspan fill="#4d5566">........................................ </tspan><tspan fill="#c9d1d9">23</tspan></text>
+<text x="0" y="1788" xml:space="preserve" font-size="28"><tspan fill="#4d5566">. </tspan><tspan fill="#e3b341">Commits: </tspan><tspan fill="#4d5566">................. </tspan><tspan fill="#c9d1d9">1,866 </tspan><tspan fill="#e3b341">{Contributions: 2,011} </tspan><tspan fill="#4d5566">| </tspan><tspan fill="#e3b341">Pull Requests: </tspan><tspan fill="#4d5566">........................ </tspan><tspan fill="#c9d1d9">127 </tspan><tspan fill="#e3b341">{Merged: 109}</tspan></text>
+<text x="0" y="1830" xml:space="preserve" font-size="28"><tspan fill="#4d5566">. </tspan><tspan fill="#e3b341">Current Streak: </tspan><tspan fill="#4d5566">.......... </tspan><tspan fill="#c9d1d9">116 days </tspan><tspan fill="#e3b341">{Longest: 116 days} </tspan><tspan fill="#4d5566">| </tspan><tspan fill="#e3b341">Followers: </tspan><tspan fill="#4d5566">........................................... </tspan><tspan fill="#c9d1d9">15</tspan></text>
 
   </g>
 </svg>

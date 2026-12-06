@@ -1,14 +1,14 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796591766" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796591766" />
-  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796591766" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796591873" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796591873" />
+  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796591873" width="100%" />
 </picture>
 
 <div align="center">
 
 **Contact:** [Portfolio (Released)](https://portfolio-v1-0-zeta-seven.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sujay-paul-684537374/) · [GitHub](https://github.com/EL-STRIX) · [sujaypaul892@gmail.com](mailto:sujaypaul892@gmail.com)
 
-**Featured Repositories:** [Finzo](https://github.com/EL-STRIX/Finzo) · [C Games Collection](https://github.com/EL-STRIX/C-GAMES-COLLECTION) · [CampusPlus](https://github.com/EL-STRIX/CampusPlus) · [Docyra](https://github.com/EL-STRIX/Docyra)
+**Featured Repositories:** [Finzo](https://github.com/EL-STRIX/Finzo) · [C Games Collection](https://github.com/EL-STRIX/C-GAMES-COLLECTION) · [CampusPlus](https://github.com/EL-STRIX/CampusPlus) · [Docyra](https://github.com/EL-STRIX/Docyra) · [IMDb Clone](https://github.com/EL-STRIX/IMDB-Clone) · [Vibe Check](https://github.com/EL-STRIX/Vibe-Check)
 
 </div>
 
@@ -45,6 +45,8 @@ Software Developer | Full-Stack Development
 - [**C Games Collection**](https://github.com/EL-STRIX/C-GAMES-COLLECTION) (`Released`) — Desktop mini-game suite with a unified GTK4 launcher and GLib score persistence. *Stack: C, GTK4, GLib, CSS*
 - [**CampusPlus**](https://github.com/EL-STRIX/CampusPlus) (`Released`) — Campus lab hardware fault reporting platform with duplicate detection and admin triage. *Stack: React, Node.js, Express.js, PostgreSQL, Prisma, Tailwind CSS*
 - [**Docyra**](https://github.com/EL-STRIX/Docyra) (`Released`) — Multi-tenant clinic appointment platform with React patient portal and Angular ops. *Stack: React, Angular, Node.js, Express.js, MongoDB, Socket.IO*
+- [**IMDb Clone**](https://github.com/EL-STRIX/IMDB-Clone) (`Released`) — Movie discovery platform with instant search, reviews, and offline-first IndexedDB watchlist. *Stack: Next.js, TypeScript, React, Tailwind CSS, TanStack Query, IndexedDB*
+- [**Vibe Check**](https://github.com/EL-STRIX/Vibe-Check) (`Released`) — GitHub profile analyzer generating deterministic vibe scores, dev titles, and shareable cards. *Stack: HTML, CSS, JavaScript, Node.js, GitHub REST &amp; GraphQL APIs*
 
 #### GitHub Statistics
 - **Repositories:** 13 (Public: 11, Private: 2)
