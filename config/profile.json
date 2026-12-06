@@ -16,15 +16,15 @@
   "tech_stack": [
     {
       "name": "Primary Languages",
-      "value": "PHP, JavaScript, Python, C"
+      "value": "C, C++, JavaScript, PHP, Python"
     },
     {
-      "name": "Additional Langs",
-      "value": "TypeScript"
+      "name": "Additional Languages",
+      "value": "Java, Go, Rust, TypeScript"
     },
     {
       "name": "Frontend",
-      "value": "HTML, CSS, React, Angular, Tailwind CSS"
+      "value": "HTML, CSS, JavaScript, React, Tailwind CSS, Bootstrap"
     },
     {
       "name": "Backend",
@@ -35,7 +35,7 @@
       "value": "MySQL, PostgreSQL, MongoDB"
     },
     {
-      "name": "Tools",
+      "name": "Tools & Platforms",
       "value": "Git, GitHub, VS Code, JetBrains IDEs, Vercel"
     },
     {
@@ -88,7 +88,7 @@
       "name": "Smart Parking System",
       "description": "Smart parking solution with an admin web interface and a user-facing application.",
       "stack": "",
-      "status": "In Development",
+      "status": "Target Release: December 2026",
       "url": ""
     }
   ]

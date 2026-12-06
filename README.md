@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796588906" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796588906" />
-  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796588906" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796589484" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796589484" />
+  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796589484" width="100%" />
 </picture>
 
 <div align="center">
@@ -20,12 +20,12 @@
 Software Developer | Full-Stack | Open to Internships
 
 #### Technical Skills
-- **Primary Languages:** PHP, JavaScript, Python, C
-- **Additional Langs:** TypeScript
-- **Frontend:** HTML, CSS, React, Angular, Tailwind CSS
+- **Primary Languages:** C, C++, JavaScript, PHP, Python
+- **Additional Languages:** Java, Go, Rust, TypeScript
+- **Frontend:** HTML, CSS, JavaScript, React, Tailwind CSS, Bootstrap
 - **Backend:** PHP, Node.js, Express.js, REST APIs
 - **Database:** MySQL, PostgreSQL, MongoDB
-- **Tools:** Git, GitHub, VS Code, JetBrains IDEs, Vercel
+- **Tools &amp; Platforms:** Git, GitHub, VS Code, JetBrains IDEs, Vercel
 - **DevOps &amp; CI/CD:** GitHub Actions, CI/CD
 - **OS:** Windows, Ubuntu
 - **Spoken:** English, Bengali, Hindi
@@ -43,7 +43,7 @@ Software Developer | Full-Stack | Open to Internships
 - [**C Games Collection**](https://github.com/EL-STRIX/C-GAMES-COLLECTION) (`Released`) — Desktop mini-game suite with a unified GTK4 launcher and GLib score persistence. *Stack: C, GTK4, GLib, CSS*
 - [**CampusPlus**](https://github.com/EL-STRIX/CampusPlus) (`Released`) — Campus lab hardware fault reporting platform with duplicate detection and admin triage. *Stack: React, Node.js, Express.js, PostgreSQL, Prisma, Tailwind CSS*
 - [**Docyra**](https://github.com/EL-STRIX/Docyra) (`Released`) — Multi-tenant clinic appointment platform with React patient portal and Angular ops. *Stack: React, Angular, Node.js, Express.js, MongoDB, Socket.IO*
-- **Smart Parking System** (`In Development`) — Smart parking solution with an admin web interface and a user-facing application.
+- **Smart Parking System** (`Target Release: December 2026`) — Smart parking solution with an admin web interface and a user-facing application.
 
 #### GitHub Statistics
 - **Repositories:** 13 (Public: 11, Private: 2)
@@ -57,6 +57,6 @@ Software Developer | Full-Stack | Open to Internships
 
 <div align="center">
 
-<sub>Last updated: 07 Dec 2026, 01:58 AM IST</sub>
+<sub>Last updated: 07 Dec 2026, 02:08 AM IST</sub>
 
 </div>
