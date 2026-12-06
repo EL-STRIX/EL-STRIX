@@ -70,3 +70,6 @@ generated/svg/*
 
 # Logs
 *.log
+
+# Documentation (kept locally, untracked by Git)
+docs/
