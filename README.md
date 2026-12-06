@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796592957" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796592957" />
-  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796592957" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796593016" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796593016" />
+  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796593016" width="100%" />
 </picture>
 
 <div align="center">
@@ -58,6 +58,6 @@ Software Developer | Full-Stack Development | SDE Aspirant
 
 <div align="center">
 
-<sub>Last updated: 07 Dec 2026, 03:05 AM IST</sub>
+<sub>Last updated: 07 Dec 2026, 03:06 AM IST</sub>
 
 </div>
