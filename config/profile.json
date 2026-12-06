@@ -2,7 +2,7 @@
   "username": "EL-STRIX",
   "name": "Sujay Paul",
   "terminal_header": "sujay@EL-STRIX",
-  "role": "Software Developer | Full-Stack | Open to Internships",
+  "role": "Software Developer | Full-Stack Development",
   "bio": "Automated GitHub Profile Engine",
   "location": "Kolkata, West Bengal, India",
   "timezone": "Asia/Kolkata",
@@ -24,15 +24,23 @@
     },
     {
       "name": "Frontend",
-      "value": "HTML, CSS, JavaScript, React, Tailwind CSS, Bootstrap"
+      "value": "HTML, CSS, React, Angular, Tailwind CSS, Bootstrap"
     },
     {
       "name": "Backend",
-      "value": "PHP, Node.js, Express.js, REST APIs"
+      "value": "PHP, Node.js, Express.js, REST APIs, Auth & RBAC"
     },
     {
       "name": "Database",
-      "value": "MySQL, PostgreSQL, MongoDB"
+      "value": "MySQL, PostgreSQL, MongoDB, Prisma, DB Design"
+    },
+    {
+      "name": "Core CS",
+      "value": "DSA, OOP, DBMS, OS, CN, Problem Solving"
+    },
+    {
+      "name": "Software Engineering",
+      "value": "SDLC, Clean Code, Design Patterns, Testing"
     },
     {
       "name": "Tools & Platforms",
@@ -40,11 +48,11 @@
     },
     {
       "name": "DevOps & CI/CD",
-      "value": "GitHub Actions, CI/CD"
+      "value": "GitHub Actions, CI/CD, npm, Composer"
     },
     {
       "name": "OS",
-      "value": "Windows, Ubuntu"
+      "value": "Windows, Linux (Ubuntu)"
     },
     {
       "name": "Spoken",
@@ -52,7 +60,7 @@
     },
     {
       "name": "Status",
-      "value": "Open to Software Internships & Freelance"
+      "value": "Open to Software Development Internships & Collaboration"
     }
   ],
   "featured_projects": [
@@ -83,13 +91,6 @@
       "stack": "React, Angular, Node.js, Express.js, MongoDB, Socket.IO",
       "status": "Released",
       "url": "https://github.com/EL-STRIX/Docyra"
-    },
-    {
-      "name": "Smart Parking System",
-      "description": "Smart parking solution with an admin web interface and a user-facing application.",
-      "stack": "",
-      "status": "Target Release: December 2026",
-      "url": ""
     }
   ]
 }

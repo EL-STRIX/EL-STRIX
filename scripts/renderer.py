@@ -19,18 +19,30 @@ class SVGRenderer:
     """Complete SVG Profile Rendering Engine (Phase 05).
 
     Renders a neofetch-style terminal banner with ASCII art on the left
-    and profile data on the right. The SVG is sized to fit GitHub's
-    README container with viewBox scaling across screen sizes.
+    and profile data on the right. The SVG uses a unified base typography
+    and shared horizontal boundaries across every section.
     """
+
+    BANNER_WIDTH = 1860
+    LEFT_MARGIN = 20
+    RIGHT_MARGIN = 35
+    CONTENT_RIGHT_X = BANNER_WIDTH - RIGHT_MARGIN  # 1825
+    RIGHT_PANEL_X = 716
+    RIGHT_PANEL_COLS = 72
+    FULL_WIDTH_COLS = 117
+    BASE_FONT_SIZE = 28
+    BASE_FONT_FAMILY = "Consolas, 'Courier New', monospace"
+    LINE_HEIGHT = 42
+    PROJECT_INDENT_X = 50
+    DESCRIPTION_WRAP_CHARS = 112
 
     def __init__(self, output_dir: str | None = None) -> None:
         """Initialize the SVGRenderer with configuration and processed stats."""
         self.output_dir = output_dir or str(PathManager.ASSET_SVG_DIR)
         ensure_dir(self.output_dir)
 
-        # Terminal dimensions sized for GitHub README width.
-        self.width = 1780
-        self.font_family = "Consolas, 'Courier New', monospace"
+        self.width = self.BANNER_WIDTH
+        self.font_family = self.BASE_FONT_FAMILY
 
         try:
             self.configs = ConfigLoader.load_all()
@@ -110,15 +122,22 @@ class SVGRenderer:
         self,
         parts: list[TextPart],
         y: int,
-        font_size: int = 32,
+        font_size: int | None = None,
         right_align_index: int = -1,
         right_x: int = 0,
+        left_x: int = 0,
+        bold: bool = False,
     ) -> str:
         """Render a single line of terminal text with multiple colored spans."""
+        size = font_size if font_size is not None else self.BASE_FONT_SIZE
+        weight_attr = ' font-weight="700"' if bold else ""
         svg = ""
         left_parts = parts[:right_align_index] if right_align_index != -1 else parts
         if left_parts:
-            svg += f'<text x="0" y="{y}" xml:space="preserve" font-size="{font_size}">'
+            svg += (
+                f'<text x="{left_x}" y="{y}" xml:space="preserve" '
+                f'font-size="{size}"{weight_attr}>'
+            )
             svg += self._render_spans(left_parts)
             svg += "</text>\n"
 
@@ -126,12 +145,29 @@ class SVGRenderer:
             right_parts = parts[right_align_index:]
             svg += (
                 f'<text x="{right_x}" y="{y}" text-anchor="end" '
-                f'xml:space="preserve" font-size="{font_size}">'
+                f'xml:space="preserve" font-size="{size}"{weight_attr}>'
             )
             svg += self._render_spans(right_parts, strip_trailing=True)
             svg += "</text>\n"
 
         return svg
+
+    @staticmethod
+    def _wrap_text(text: str, max_chars: int) -> list[str]:
+        """Wrap text cleanly on word boundaries without exceeding max_chars."""
+        words = text.split()
+        if not words:
+            return []
+        lines: list[str] = []
+        current = words[0]
+        for word in words[1:]:
+            if len(current) + 1 + len(word) <= max_chars:
+                current += " " + word
+            else:
+                lines.append(current)
+                current = word
+        lines.append(current)
+        return lines
 
     @staticmethod
     def _dots(key: str, val: str, total: int = 50) -> str:
@@ -176,7 +212,8 @@ class SVGRenderer:
         """Render the right-side terminal header, role, skills, and contact blocks."""
         right_svg = ""
         y = 30
-        lh = 44
+        lh = self.LINE_HEIGHT
+        panel_cols = self.RIGHT_PANEL_COLS
 
         text_main = palette["text_main"]
         text_dim = palette["text_dim"]
@@ -188,16 +225,17 @@ class SVGRenderer:
         right_svg += self._render_line(
             [
                 (header_text, text_main),
-                (self._dashes(header_text, 58), text_dim),
+                (self._dashes(header_text, panel_cols), text_dim),
             ],
             y,
+            bold=True,
         )
         y += lh
 
         # Concise professional identity line (if configured)
         role_text = self.profile.get("role", "")
         if role_text:
-            right_svg += self._render_line([(role_text, text_val)], y, font_size=28)
+            right_svg += self._render_line([(role_text, text_val)], y, bold=True)
             y += lh
 
         # Technical Skills & Status
@@ -207,7 +245,7 @@ class SVGRenderer:
             val = item.get("value", "")
             if not key or not val:
                 continue
-            dots = self._dots(key, val, 58)
+            dots = self._dots(key, val, panel_cols)
             right_svg += self._render_line(
                 [
                     (". ", text_dim),
@@ -223,9 +261,10 @@ class SVGRenderer:
         right_svg += self._render_line(
             [
                 ("- Contact ", text_main),
-                (self._dashes("- Contact ", 58), text_dim),
+                (self._dashes("- Contact ", panel_cols), text_dim),
             ],
             y,
+            bold=True,
         )
         y += lh
 
@@ -242,7 +281,7 @@ class SVGRenderer:
         for key, val, href in contacts:
             if not val:
                 continue
-            dots = self._dots(key, val, 58)
+            dots = self._dots(key, val, panel_cols)
             right_svg += self._render_line(
                 [
                     (". ", text_dim),
@@ -260,7 +299,7 @@ class SVGRenderer:
         """Render the full-width Featured Projects block."""
         svg = ""
         y = start_y
-        lh = 44
+        lh = self.LINE_HEIGHT
 
         text_main = palette["text_main"]
         text_dim = palette["text_dim"]
@@ -271,13 +310,15 @@ class SVGRenderer:
         svg += self._render_line(
             [
                 ("- Featured Projects ", text_main),
-                (self._dashes("- Featured Projects ", 98), text_dim),
+                (self._dashes("- Featured Projects ", self.FULL_WIDTH_COLS), text_dim),
             ],
             y,
+            bold=True,
         )
         y += lh
 
         projects = self.profile.get("featured_projects", [])
+        full_right_x = self.CONTENT_RIGHT_X - self.LEFT_MARGIN
         for proj in projects:
             name = proj.get("name", "")
             status = proj.get("status", "")
@@ -291,7 +332,7 @@ class SVGRenderer:
             status_badge = f"[{status}]" if status else ""
             if status_badge:
                 status_color = text_green if status.lower() == "released" else text_val
-                dots = self._dots(name, status_badge, 98)
+                dots = self._dots(name, status_badge, self.FULL_WIDTH_COLS)
                 svg += self._render_line(
                     [
                         (". ", text_dim),
@@ -300,6 +341,7 @@ class SVGRenderer:
                         (status_badge, status_color),
                     ],
                     y,
+                    bold=True,
                 )
             else:
                 svg += self._render_line(
@@ -308,21 +350,23 @@ class SVGRenderer:
                         (name, text_key, url or None),
                     ],
                     y,
+                    bold=True,
                 )
 
             if description:
-                y += 38
-                svg += self._render_line(
-                    [("    " + description, text_main)],
-                    y,
-                    font_size=28,
-                )
+                for desc_line in self._wrap_text(description, self.DESCRIPTION_WRAP_CHARS):
+                    y += lh
+                    svg += self._render_line(
+                        [(desc_line, text_main)],
+                        y,
+                        left_x=self.PROJECT_INDENT_X,
+                    )
 
             if stack or url:
-                y += 36
+                y += lh
                 meta_parts: list[TextPart] = []
                 if stack:
-                    meta_parts.append(("    Stack: ", text_dim))
+                    meta_parts.append(("Stack: ", text_dim))
                     meta_parts.append((stack, text_main))
                 if url:
                     repo_label = url.replace("https://github.com/", "")
@@ -331,14 +375,18 @@ class SVGRenderer:
                     svg += self._render_line(
                         meta_parts,
                         y,
-                        font_size=26,
                         right_align_index=right_idx,
-                        right_x=1715,
+                        right_x=full_right_x,
+                        left_x=self.PROJECT_INDENT_X,
                     )
                 else:
-                    svg += self._render_line(meta_parts, y, font_size=26)
+                    svg += self._render_line(
+                        meta_parts,
+                        y,
+                        left_x=self.PROJECT_INDENT_X,
+                    )
 
-            y += lh
+            y += lh + 6
 
         return svg, y
 
@@ -346,7 +394,7 @@ class SVGRenderer:
         """Render the full-width GitHub Stats block without LOC."""
         svg = ""
         y = start_y
-        lh = 46
+        lh = self.LINE_HEIGHT
 
         text_main = palette["text_main"]
         text_dim = palette["text_dim"]
@@ -355,9 +403,10 @@ class SVGRenderer:
         svg += self._render_line(
             [
                 ("- GitHub Stats ", text_main),
-                (self._dashes("- GitHub Stats ", 98), text_dim),
+                (self._dashes("- GitHub Stats ", self.FULL_WIDTH_COLS), text_dim),
             ],
             y,
+            bold=True,
         )
         y += lh
 
@@ -390,9 +439,11 @@ class SVGRenderer:
         long_streak_str = f"{{Longest: {longest_streak:,} days}}"
         followers_str = f"{followers:,}"
 
-        # Align left column to width 49 and right column to width 47 (total 98 with "| ")
-        d1 = max(49 - len(". Repositories: ") - 1 - len(f"{repo_cnt_str} {repo_scope} "), 2)
-        d2 = max(47 - len("Stars Earned: ") - 1 - len(stars_str), 2)
+        left_col = self.FULL_WIDTH_COLS // 2  # 58
+        right_col = self.FULL_WIDTH_COLS - left_col - 2  # 57 (with "| ")
+
+        d1 = max(left_col - len(". Repositories: ") - 1 - len(f"{repo_cnt_str} {repo_scope} "), 2)
+        d2 = max(right_col - len("Stars Earned: ") - 1 - len(stars_str), 2)
         svg += self._render_line(
             [
                 (". ", text_dim),
@@ -410,8 +461,8 @@ class SVGRenderer:
         y += lh
 
         contrib_note = f"{{Contributions: {contrib_str}}}"
-        d1 = max(49 - len(". Commits: ") - 1 - len(f"{commits_str} {contrib_note} "), 2)
-        d2 = max(47 - len("Pull Requests: ") - 1 - len(f"{prs_str} {merged_str}"), 2)
+        d1 = max(left_col - len(". Commits: ") - 1 - len(f"{commits_str} {contrib_note} "), 2)
+        d2 = max(right_col - len("Pull Requests: ") - 1 - len(f"{prs_str} {merged_str}"), 2)
         svg += self._render_line(
             [
                 (". ", text_dim),
@@ -430,10 +481,10 @@ class SVGRenderer:
         y += lh
 
         d1 = max(
-            49 - len(". Current Streak: ") - 1 - len(f"{curr_streak_str} {long_streak_str} "),
+            left_col - len(". Current Streak: ") - 1 - len(f"{curr_streak_str} {long_streak_str} "),
             2,
         )
-        d2 = max(47 - len("Followers: ") - 1 - len(followers_str), 2)
+        d2 = max(right_col - len("Followers: ") - 1 - len(followers_str), 2)
         svg += self._render_line(
             [
                 (". ", text_dim),
@@ -473,7 +524,8 @@ class SVGRenderer:
             full_width_svg = projects_svg + stats_svg
 
             final_height = max(y + 20, int(ascii_height) + 40, 500)
-            right_x = 720
+            right_x = self.RIGHT_PANEL_X
+            left_x = self.LEFT_MARGIN
 
             svg = f'''<svg xmlns="http://www.w3.org/2000/svg"
      viewBox="0 0 {self.width} {final_height}"
@@ -515,7 +567,7 @@ class SVGRenderer:
   </g>
 
   <!-- Full Width Panel: Featured Projects & GitHub Stats -->
-  <g transform="translate(20, 20)">
+  <g transform="translate({left_x}, 20)">
     {full_width_svg}
   </g>
 </svg>'''

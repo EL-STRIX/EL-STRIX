@@ -26,9 +26,9 @@ def test_dots_and_dashes() -> None:
     assert set(dashes) == {"\u2500"}
 
 
-def test_render_line_escaping() -> None:
+def test_render_line_escaping(tmp_path: Path) -> None:
     """Test XML/HTML escaping in _render_line."""
-    renderer = SVGRenderer(output_dir="tmp")
+    renderer = SVGRenderer(output_dir=str(tmp_path))
     line = renderer._render_line(
         [("<script>alert('xss')</script>&", "#ffffff")],
         y=50,
@@ -37,9 +37,9 @@ def test_render_line_escaping() -> None:
     assert "&lt;script&gt;alert('xss')&lt;/script&gt;&amp;" in line
 
 
-def test_render_line_with_safe_links() -> None:
+def test_render_line_with_safe_links(tmp_path: Path) -> None:
     """Test that valid URLs render <a> wrappers and unsafe schemes are ignored."""
-    renderer = SVGRenderer(output_dir="tmp")
+    renderer = SVGRenderer(output_dir=str(tmp_path))
     safe_line = renderer._render_line(
         [("Finzo", "#e3b341", "https://github.com/EL-STRIX/Finzo")],
         y=50,
@@ -87,7 +87,13 @@ def test_render_execution(mocker, tmp_path: Path) -> None:
 
     for svg_file in (light_svg, dark_svg):
         content = svg_file.read_text(encoding="utf-8")
-        ET.fromstring(content)
+        root = ET.fromstring(content)
+        text_sizes = {
+            elem.attrib.get("font-size")
+            for elem in root.iter("{http://www.w3.org/2000/svg}text")
+            if "font-size" in elem.attrib
+        }
+        assert text_sizes == {str(SVGRenderer.BASE_FONT_SIZE)}
         assert "Lines of Code" not in content
         assert "1,849" in content
         assert "{Merged: 109}" in content

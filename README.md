@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796589484" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796589484" />
-  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796589484" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796590106" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796590106" />
+  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796590106" width="100%" />
 </picture>
 
 <div align="center">
@@ -17,19 +17,21 @@
 
 ### Sujay Paul (`EL-STRIX`)
 
-Software Developer | Full-Stack | Open to Internships
+Software Developer | Full-Stack Development
 
 #### Technical Skills
 - **Primary Languages:** C, C++, JavaScript, PHP, Python
 - **Additional Languages:** Java, Go, Rust, TypeScript
-- **Frontend:** HTML, CSS, JavaScript, React, Tailwind CSS, Bootstrap
-- **Backend:** PHP, Node.js, Express.js, REST APIs
-- **Database:** MySQL, PostgreSQL, MongoDB
+- **Frontend:** HTML, CSS, React, Angular, Tailwind CSS, Bootstrap
+- **Backend:** PHP, Node.js, Express.js, REST APIs, Auth &amp; RBAC
+- **Database:** MySQL, PostgreSQL, MongoDB, Prisma, DB Design
+- **Core CS:** DSA, OOP, DBMS, OS, CN, Problem Solving
+- **Software Engineering:** SDLC, Clean Code, Design Patterns, Testing
 - **Tools &amp; Platforms:** Git, GitHub, VS Code, JetBrains IDEs, Vercel
-- **DevOps &amp; CI/CD:** GitHub Actions, CI/CD
-- **OS:** Windows, Ubuntu
+- **DevOps &amp; CI/CD:** GitHub Actions, CI/CD, npm, Composer
+- **OS:** Windows, Linux (Ubuntu)
 - **Spoken:** English, Bengali, Hindi
-- **Status:** Open to Software Internships &amp; Freelance
+- **Status:** Open to Software Development Internships &amp; Collaboration
 
 #### Contact
 - **Location:** Kolkata, West Bengal, India
@@ -43,7 +45,6 @@ Software Developer | Full-Stack | Open to Internships
 - [**C Games Collection**](https://github.com/EL-STRIX/C-GAMES-COLLECTION) (`Released`) — Desktop mini-game suite with a unified GTK4 launcher and GLib score persistence. *Stack: C, GTK4, GLib, CSS*
 - [**CampusPlus**](https://github.com/EL-STRIX/CampusPlus) (`Released`) — Campus lab hardware fault reporting platform with duplicate detection and admin triage. *Stack: React, Node.js, Express.js, PostgreSQL, Prisma, Tailwind CSS*
 - [**Docyra**](https://github.com/EL-STRIX/Docyra) (`Released`) — Multi-tenant clinic appointment platform with React patient portal and Angular ops. *Stack: React, Angular, Node.js, Express.js, MongoDB, Socket.IO*
-- **Smart Parking System** (`Target Release: December 2026`) — Smart parking solution with an admin web interface and a user-facing application.
 
 #### GitHub Statistics
 - **Repositories:** 13 (Public: 11, Private: 2)
