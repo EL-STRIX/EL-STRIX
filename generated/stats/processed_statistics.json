@@ -1,10 +1,10 @@
 {
   "profile": {
     "total_public_repositories": 11,
-    "total_followers": 15,
+    "total_followers": 16,
     "total_following": 14,
     "profile_creation_date": "2025-03-21T15:07:47Z",
-    "days_since_account_creation": 625,
+    "days_since_account_creation": 626,
     "account_age_years": 1.71
   },
   "repositories": {
@@ -144,11 +144,11 @@
     ]
   },
   "commits": {
-    "total_commits": 1879,
-    "public_commits": 1800,
-    "total_git_commits": 2784,
-    "recent_commits": 326,
-    "commit_frequency": 10.87,
+    "total_commits": 1880,
+    "public_commits": 1801,
+    "total_git_commits": 2785,
+    "recent_commits": 323,
+    "commit_frequency": 10.77,
     "commits_per_repository": {
       "LUMINA": 25,
       "Portfolio-V2.0": 8,
@@ -157,7 +157,7 @@
       "Finzo": 1559,
       "Slotara": 69,
       "Portfolio-V1.0": 20,
-      "EL-STRIX": 490,
+      "EL-STRIX": 491,
       "CampusPlus": 70,
       "SHIPYAED": 30,
       "ShadowFox_Personal_Portfolio": 2,
@@ -171,10 +171,6 @@
       "Vibe-Check": 29
     },
     "commit_timeline": [
-      {
-        "date": "2026-11-07",
-        "commits": 4
-      },
       {
         "date": "2026-11-08",
         "commits": 1
@@ -293,71 +289,75 @@
       },
       {
         "date": "2026-12-07",
-        "commits": 10
+        "commits": 11
+      },
+      {
+        "date": "2026-12-08",
+        "commits": 0
       }
     ]
   },
   "contributions": {
-    "total_contributions": 2024,
+    "total_contributions": 2025,
     "max_daily_contributions": 104,
     "current_streak": 117,
     "longest_streak": 117,
-    "yearly_contributions": 2024
+    "yearly_contributions": 2025
   },
   "loc": {
-    "total_lines": 1771255,
-    "additions": 1771255,
-    "deletions": 1363839,
-    "net_lines": 407416
+    "total_lines": 1771704,
+    "additions": 1771704,
+    "deletions": 1364106,
+    "net_lines": 407598
   },
   "languages": {
     "languages_used": 7,
-    "total_bytes": 58290176,
+    "total_bytes": 58648576,
     "most_used_language": "PHP",
     "percentage_per_language": {
-      "PHP": 38.17,
-      "JavaScript": 33.02,
-      "HTML": 9.46,
-      "Python": 8.7,
-      "TypeScript": 5.67,
-      "C": 3.94,
-      "Jupyter Notebook": 1.04
+      "PHP": 37.94,
+      "JavaScript": 32.82,
+      "HTML": 9.4,
+      "Python": 9.26,
+      "TypeScript": 5.64,
+      "C": 3.91,
+      "Jupyter Notebook": 1.03
     },
     "language_ranking": [
       {
         "language": "PHP",
         "bytes": 22249472,
-        "percentage": 38.17
+        "percentage": 37.94
       },
       {
         "language": "JavaScript",
         "bytes": 19247104,
-        "percentage": 33.02
+        "percentage": 32.82
       },
       {
         "language": "HTML",
         "bytes": 5513216,
-        "percentage": 9.46
+        "percentage": 9.4
       },
       {
         "language": "Python",
-        "bytes": 5071872,
-        "percentage": 8.7
+        "bytes": 5430272,
+        "percentage": 9.26
       },
       {
         "language": "TypeScript",
         "bytes": 3307520,
-        "percentage": 5.67
+        "percentage": 5.64
       },
       {
         "language": "C",
         "bytes": 2294784,
-        "percentage": 3.94
+        "percentage": 3.91
       },
       {
         "language": "Jupyter Notebook",
         "bytes": 606208,
-        "percentage": 1.04
+        "percentage": 1.03
       }
     ]
   },
@@ -854,7 +854,7 @@
       },
       {
         "date": "2026-12-06",
-        "commits": 24
+        "commits": 25
       }
     ]
   },
