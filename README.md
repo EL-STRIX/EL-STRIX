@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796805884" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796805884" />
-  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796805884" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1796904845" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1796904845" />
+  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1796904845" width="100%" />
 </picture>
 
 <div align="center">
@@ -47,17 +47,17 @@ Software Developer | Full-Stack Development | SDE Aspirant
 - [**Vibe Check**](https://github.com/EL-STRIX/Vibe-Check) (`Released`) — GitHub profile analyzer generating deterministic vibe scores, dev titles, and shareable cards. *Stack: HTML, CSS, JavaScript, Node.js, GitHub REST &amp; GraphQL APIs*
 
 #### GitHub Statistics
-- **Repositories:** 12 (Public: 11, Private: 1)
+- **Repositories:** 13 (Public: 12, Private: 1)
 - **Stars Earned:** 23
-- **Commits:** 1,877 (Contributions: 2,022)
+- **Commits:** 1,879 (Contributions: 2,025)
 - **Pull Requests:** 127 (Merged: 109)
-- **Current Streak:** 118 days (Longest: 118 days)
+- **Current Streak:** 120 days (Longest: 120 days)
 - **Followers:** 16
 
 </details>
 
 <div align="center">
 
-<sub>Last updated: 09 Dec 2026, 02:14 PM IST</sub>
+<sub>Last updated: 10 Dec 2026, 05:44 PM IST</sub>
 
 </div>

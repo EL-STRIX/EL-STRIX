@@ -1,25 +1,25 @@
 {
   "profile": {
-    "total_public_repositories": 11,
+    "total_public_repositories": 12,
     "total_followers": 16,
     "total_following": 14,
     "profile_creation_date": "2025-03-21T15:07:47Z",
-    "days_since_account_creation": 627,
+    "days_since_account_creation": 628,
     "account_age_years": 1.72
   },
   "repositories": {
-    "repository_count": 12,
-    "public_repository_count": 11,
+    "repository_count": 13,
+    "public_repository_count": 12,
     "private_repository_count": 1,
     "archived_repository_count": 0,
     "forked_repository_count": 0,
-    "original_repository_count": 12,
-    "active_repository_count": 11,
-    "repository_growth": 12
+    "original_repository_count": 13,
+    "active_repository_count": 12,
+    "repository_growth": 13
   },
   "stars": {
     "total_stars": 23,
-    "average_stars": 1.92,
+    "average_stars": 1.77,
     "most_starred_repository": "C-GAMES-COLLECTION",
     "least_starred_repository": "Vibe-Check",
     "star_ranking": [
@@ -56,6 +56,10 @@
         "stars": 0
       },
       {
+        "repository": "Insta-Vibe",
+        "stars": 0
+      },
+      {
         "repository": "ML-Project",
         "stars": 0
       },
@@ -73,7 +77,7 @@
       }
     ],
     "star_distribution": {
-      "0": 6,
+      "0": 7,
       "1-10": 6,
       "11-50": 0,
       "51-100": 0,
@@ -82,7 +86,7 @@
   },
   "forks": {
     "total_forks": 5,
-    "average_forks": 0.42,
+    "average_forks": 0.38,
     "most_forked_repository": "Docyra",
     "repository_fork_rankings": [
       {
@@ -114,6 +118,10 @@
         "forks": 0
       },
       {
+        "repository": "Insta-Vibe",
+        "forks": 0
+      },
+      {
         "repository": "ML-Project",
         "forks": 0
       },
@@ -136,11 +144,11 @@
     ]
   },
   "commits": {
-    "total_commits": 1877,
-    "public_commits": 1802,
-    "total_git_commits": 2786,
-    "recent_commits": 319,
-    "commit_frequency": 10.63,
+    "total_commits": 1879,
+    "public_commits": 1804,
+    "total_git_commits": 2788,
+    "recent_commits": 321,
+    "commit_frequency": 10.7,
     "commits_per_repository": {
       "LUMINA": 25,
       "Portfolio-V2.0": 8,
@@ -149,7 +157,7 @@
       "Finzo": 1559,
       "Slotara": 69,
       "Portfolio-V1.0": 20,
-      "EL-STRIX": 492,
+      "EL-STRIX": 493,
       "CampusPlus": 70,
       "SHIPYAED": 30,
       "ShadowFox_Personal_Portfolio": 2,
@@ -160,13 +168,10 @@
       "Automated-Resume-Parser": 14,
       "Resume-Job-Matching": 18,
       "IMDB-Clone": 70,
-      "Vibe-Check": 29
+      "Vibe-Check": 29,
+      "Insta-Vibe": 1
     },
     "commit_timeline": [
-      {
-        "date": "2026-11-09",
-        "commits": 1
-      },
       {
         "date": "2026-11-10",
         "commits": 1
@@ -285,77 +290,81 @@
       },
       {
         "date": "2026-12-09",
-        "commits": 0
+        "commits": 1
+      },
+      {
+        "date": "2026-12-10",
+        "commits": 2
       }
     ]
   },
   "contributions": {
-    "total_contributions": 2022,
+    "total_contributions": 2025,
     "max_daily_contributions": 104,
-    "current_streak": 118,
-    "longest_streak": 118,
-    "yearly_contributions": 2022
+    "current_streak": 120,
+    "longest_streak": 120,
+    "yearly_contributions": 2025
   },
   "loc": {
-    "total_lines": 1775923,
-    "additions": 1775923,
-    "deletions": 1368273,
-    "net_lines": 407650
+    "total_lines": 1780730,
+    "additions": 1780730,
+    "deletions": 1372551,
+    "net_lines": 408179
   },
   "languages": {
     "languages_used": 7,
-    "total_bytes": 56472576,
+    "total_bytes": 57050112,
     "most_used_language": "PHP",
     "percentage_per_language": {
-      "PHP": 39.4,
-      "JavaScript": 34.08,
-      "Python": 10.23,
-      "HTML": 9.76,
-      "C": 4.06,
-      "TypeScript": 1.39,
-      "Jupyter Notebook": 1.07
+      "PHP": 39.0,
+      "JavaScript": 33.74,
+      "Python": 11.14,
+      "HTML": 9.66,
+      "C": 4.02,
+      "TypeScript": 1.37,
+      "Jupyter Notebook": 1.06
     },
     "language_ranking": [
       {
         "language": "PHP",
         "bytes": 22249472,
-        "percentage": 39.4
+        "percentage": 39.0
       },
       {
         "language": "JavaScript",
         "bytes": 19247104,
-        "percentage": 34.08
+        "percentage": 33.74
       },
       {
         "language": "Python",
-        "bytes": 5777408,
-        "percentage": 10.23
+        "bytes": 6354944,
+        "percentage": 11.14
       },
       {
         "language": "HTML",
         "bytes": 5513216,
-        "percentage": 9.76
+        "percentage": 9.66
       },
       {
         "language": "C",
         "bytes": 2294784,
-        "percentage": 4.06
+        "percentage": 4.02
       },
       {
         "language": "TypeScript",
         "bytes": 784384,
-        "percentage": 1.39
+        "percentage": 1.37
       },
       {
         "language": "Jupyter Notebook",
         "bytes": 606208,
-        "percentage": 1.07
+        "percentage": 1.06
       }
     ]
   },
   "activity": {
-    "most_recently_updated_repository": "EL-STRIX",
-    "recently_created_repository": "ML-Project",
+    "most_recently_updated_repository": "Insta-Vibe",
+    "recently_created_repository": "Insta-Vibe",
     "oldest_repository": "Finzo",
     "most_active_repository": null,
     "least_active_repository": null
@@ -430,7 +439,7 @@
     "repository_growth": [
       {
         "year": "2026",
-        "count": 12
+        "count": 13
       }
     ],
     "star_growth": [],
@@ -846,20 +855,20 @@
       },
       {
         "date": "2026-12-06",
-        "commits": 26
+        "commits": 29
       }
     ]
   },
   "recent_activity": {
     "latest_commit": null,
-    "latest_repository": "ML-Project",
+    "latest_repository": "Insta-Vibe",
     "latest_release": "v5.0.1",
-    "latest_update": "EL-STRIX"
+    "latest_update": "Insta-Vibe"
   },
   "summary": {
-    "repository_summary": "Creator of 12 repositories.",
+    "repository_summary": "Creator of 13 repositories.",
     "language_summary": "Primary language is PHP.",
-    "activity_summary": "Most recently working on EL-STRIX.",
+    "activity_summary": "Most recently working on Insta-Vibe.",
     "community_summary": "Received 23 stars across all projects."
   }
 }
