@@ -144,11 +144,11 @@
     ]
   },
   "commits": {
-    "total_commits": 1940,
-    "public_commits": 1865,
-    "total_git_commits": 2848,
-    "recent_commits": 329,
-    "commit_frequency": 10.97,
+    "total_commits": 1941,
+    "public_commits": 1866,
+    "total_git_commits": 2849,
+    "recent_commits": 296,
+    "commit_frequency": 9.87,
     "commits_per_repository": {
       "LUMINA": 25,
       "Portfolio-V2.0": 8,
@@ -157,7 +157,7 @@
       "Finzo": 1559,
       "Slotara": 69,
       "Portfolio-V1.0": 20,
-      "EL-STRIX": 498,
+      "EL-STRIX": 499,
       "CampusPlus": 122,
       "SHIPYAED": 30,
       "ShadowFox_Personal_Portfolio": 2,
@@ -172,10 +172,6 @@
       "Insta-Vibe": 1
     },
     "commit_timeline": [
-      {
-        "date": "2026-11-15",
-        "commits": 34
-      },
       {
         "date": "2026-11-16",
         "commits": 24
@@ -294,31 +290,35 @@
       },
       {
         "date": "2026-12-15",
+        "commits": 1
+      },
+      {
+        "date": "2026-12-16",
         "commits": 0
       }
     ]
   },
   "contributions": {
-    "total_contributions": 2086,
+    "total_contributions": 2087,
     "max_daily_contributions": 104,
-    "current_streak": 124,
-    "longest_streak": 124,
-    "yearly_contributions": 2086
+    "current_streak": 125,
+    "longest_streak": 125,
+    "yearly_contributions": 2087
   },
   "loc": {
-    "total_lines": 1799466,
-    "additions": 1799466,
-    "deletions": 1386359,
-    "net_lines": 413107
+    "total_lines": 1828028,
+    "additions": 1828028,
+    "deletions": 1414843,
+    "net_lines": 413185
   },
   "languages": {
     "languages_used": 7,
-    "total_bytes": 57911296,
+    "total_bytes": 57933824,
     "most_used_language": "PHP",
     "percentage_per_language": {
-      "PHP": 38.42,
-      "JavaScript": 33.86,
-      "Python": 11.84,
+      "PHP": 38.4,
+      "JavaScript": 33.84,
+      "Python": 11.87,
       "HTML": 9.52,
       "C": 3.96,
       "TypeScript": 1.35,
@@ -328,17 +328,17 @@
       {
         "language": "PHP",
         "bytes": 22249472,
-        "percentage": 38.42
+        "percentage": 38.4
       },
       {
         "language": "JavaScript",
         "bytes": 19606528,
-        "percentage": 33.86
+        "percentage": 33.84
       },
       {
         "language": "Python",
-        "bytes": 6856704,
-        "percentage": 11.84
+        "bytes": 6879232,
+        "percentage": 11.87
       },
       {
         "language": "HTML",
@@ -363,7 +363,7 @@
     ]
   },
   "activity": {
-    "most_recently_updated_repository": "Insta-Vibe",
+    "most_recently_updated_repository": "EL-STRIX",
     "recently_created_repository": "Insta-Vibe",
     "oldest_repository": "Finzo",
     "most_active_repository": null,
@@ -859,7 +859,7 @@
       },
       {
         "date": "2026-12-13",
-        "commits": 58
+        "commits": 59
       }
     ]
   },
@@ -867,12 +867,12 @@
     "latest_commit": null,
     "latest_repository": "Insta-Vibe",
     "latest_release": "v5.0.1",
-    "latest_update": "Insta-Vibe"
+    "latest_update": "EL-STRIX"
   },
   "summary": {
     "repository_summary": "Creator of 13 repositories.",
     "language_summary": "Primary language is PHP.",
-    "activity_summary": "Most recently working on Insta-Vibe.",
+    "activity_summary": "Most recently working on EL-STRIX.",
     "community_summary": "Received 23 stars across all projects."
   }
 }
