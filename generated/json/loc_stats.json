@@ -1233,11 +1233,11 @@
     ]
   },
   "EL-STRIX": {
-    "total_commits": 500,
-    "total_lines": 681049,
-    "additions": 681049,
-    "deletions": 637093,
-    "net_lines": 43956,
+    "total_commits": 501,
+    "total_lines": 685250,
+    "additions": 685250,
+    "deletions": 641628,
+    "net_lines": 43622,
     "weeks": [
       {
         "w": 1785024000,
@@ -1361,9 +1361,9 @@
       },
       {
         "w": 1797120000,
-        "a": 29556,
-        "d": 29664,
-        "c": 4
+        "a": 33757,
+        "d": 34199,
+        "c": 5
       }
     ]
   },
@@ -1668,11 +1668,11 @@
     ]
   },
   "Docyra": {
-    "total_commits": 151,
-    "total_lines": 174433,
-    "additions": 174433,
-    "deletions": 84077,
-    "net_lines": 90356,
+    "total_commits": 175,
+    "total_lines": 185116,
+    "additions": 185116,
+    "deletions": 89923,
+    "net_lines": 95193,
     "weeks": [
       {
         "w": 1789257600,
@@ -1754,9 +1754,9 @@
       },
       {
         "w": 1797120000,
-        "a": 0,
-        "d": 0,
-        "c": 0
+        "a": 10683,
+        "d": 5846,
+        "c": 24
       }
     ]
   },
