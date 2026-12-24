@@ -1251,11 +1251,11 @@
     ]
   },
   "EL-STRIX": {
-    "total_commits": 506,
-    "total_lines": 690710,
-    "additions": 690710,
-    "deletions": 647155,
-    "net_lines": 43555,
+    "total_commits": 507,
+    "total_lines": 691016,
+    "additions": 691016,
+    "deletions": 647475,
+    "net_lines": 43541,
     "weeks": [
       {
         "w": 1785024000,
@@ -1385,9 +1385,9 @@
       },
       {
         "w": 1797724800,
-        "a": 920,
-        "d": 953,
-        "c": 3
+        "a": 1226,
+        "d": 1273,
+        "c": 4
       }
     ]
   },
