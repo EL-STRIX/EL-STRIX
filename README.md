@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1798778788" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1798778788" />
-  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1798778788" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/dark.svg?v=1798863209" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/svg/light.svg?v=1798863209" />
+  <img alt="EL-STRIX Profile Banner" src="assets/svg/dark.svg?v=1798863209" width="100%" />
 </picture>
 
 <div align="center">
@@ -49,15 +49,15 @@ Software Developer | Full-Stack Development | SDE Aspirant
 #### GitHub Statistics
 - **Repositories:** 13 (Public: 12, Private: 1)
 - **Stars Earned:** 23
-- **Commits:** 1,981 (Contributions: 2,127)
+- **Commits:** 1,982 (Contributions: 2,128)
 - **Pull Requests:** 127 (Merged: 109)
-- **Current Streak:** 141 days (Longest: 141 days)
+- **Current Streak:** 142 days (Longest: 142 days)
 - **Followers:** 16
 
 </details>
 
 <div align="center">
 
-<sub>Last updated: 01 Jan 2027, 10:16 AM IST</sub>
+<sub>Last updated: 02 Jan 2027, 09:43 AM IST</sub>
 
 </div>
